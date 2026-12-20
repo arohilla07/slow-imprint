@@ -372,17 +372,19 @@ body.menu{overflow:hidden}
 footer{background:var(--foot-bg);color:var(--foot-fg)}
 footer .wrap{padding-block:clamp(3rem,7vw,5rem) 2rem}
 
-.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem clamp(2rem,6vw,5rem)}
 .credit{margin-top:clamp(2rem,5vw,3rem);padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:.6rem 2rem;flex-wrap:wrap;font-size:var(--s-1)}
 footer p.credit{max-width:none;opacity:1}
 .credit span{opacity:.72}
 .credit a{color:var(--foot-fg);text-decoration:underline;text-underline-offset:3px;font-weight:600}
-footer p{font-size:var(--s-1);opacity:.72;max-width:46ch;line-height:1.6}
-footer h4{font-family:var(--f-body);font-weight:700;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;opacity:.56;margin-bottom:.7rem}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+footer p{font-size:1rem;opacity:.78;max-width:44ch;line-height:1.65}
+footer h4{font-family:var(--f-body);font-weight:700;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;opacity:.56;margin-bottom:.95rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:1rem;line-height:1.5}
 footer a{color:inherit;text-decoration:none}
 footer a:hover{color:var(--accent-on-dark)}
-.gcf img{height:52px;width:auto;margin-top:.5rem}
+.gcf{display:flex;align-items:center;gap:1.1rem;margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.16);max-width:44ch}
+.gcf span{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.56;line-height:1.5}
+.gcf img{height:54px;width:auto}
 
 @media (min-width:1000px){.ribbon{display:block}.right{margin-inline-end:26px}#shelf .b3{--w:150px}
   .htext{max-width:55%}
@@ -790,7 +792,9 @@ footer a:hover{color:var(--accent-on-dark)}
   <div class="wrap">
     <div class="fg">
       <div>
+        <h4>Slow Imprint</h4>
         <p>Slow Imprint is the publishing house of the Slow Movement, founded by Neelesh Misra. Its books are published with Eka, the language imprint of Westland Books, and Gaon Connection.</p>
+        <div class="gcf"><span>In collaboration with</span><a href="https://www.gaonconnection.com/" aria-label="Gaon Connection"><img src="img/gc-logo-dark.png" alt="Gaon Connection"></a></div>
       </div>
       <div>
         <h4>This site</h4>
@@ -798,7 +802,7 @@ footer a:hover{color:var(--accent-on-dark)}
       </div>
       <div>
         <h4>Elsewhere</h4>
-        <ul><li><a href="https://neeleshmisra.com/">neeleshmisra.com</a></li><li><a href="https://www.youtube.com/@NeeleshMisra">YouTube</a></li><li><a href="https://www.instagram.com/neeleshmisra/">Instagram</a></li><li class="gcf"><a href="https://www.gaonconnection.com/" aria-label="Gaon Connection"><img src="img/gc-logo-dark.png" alt="Gaon Connection"></a></li></ul>
+        <ul><li><a href="https://neeleshmisra.com/">neeleshmisra.com</a></li><li><a href="https://www.youtube.com/@NeeleshMisra">YouTube</a></li><li><a href="https://www.instagram.com/neeleshmisra/">Instagram</a></li><li><a href="https://www.gaonconnection.com/">Gaon Connection</a></li></ul>
       </div>
     </div>
     <p class="credit"><span>© 2026 Slow Imprint</span><span>Designed and developed by <a href="https://postmanco.com" target="_blank" rel="noopener">Postman &amp; Co.</a></span></p>
