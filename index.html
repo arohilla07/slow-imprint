@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slow Imprint · Books from Neelesh Misra's Slow Movement</title>
+<meta name="description" content="Slow Imprint is the publishing house of the Slow Movement, founded by Neelesh Misra: Hindi poetry, essays, love stories, mythology and tales for children.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Slow Imprint">
+<meta property="og:title" content="Slow Imprint">
+<meta property="og:description" content="The publishing house of the Slow Movement, founded by Neelesh Misra: Hindi poetry, essays, love stories, mythology and tales for children.">
+<meta property="og:image" content="img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Slow Imprint logo above the covers of its five books">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400;1,6..72,500&family=Mukta:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap">
+<script>(function(){var r=document.documentElement;r.classList.add("js");try{var t=localStorage.getItem("si-theme");if(t==="dark"||t==="light")r.setAttribute("data-theme",t)}catch(e){}})();</script>
+<style>
+/* Idea: a voice becoming print. The hero is a field of sound waves that settle into the ruled lines of a page as you scroll. Then a shelf of books you can pick up, the origin told as seven postcards, the case for books on an ink band, and red threads tying writers to their books. Paper, ink, Gaon Connection red. */
+:root{
+  --bg:#ffffff; --fg:#161616; --muted:#666663; --line:#e4e4e2;
+  --accent:#d41f26; --accent-ink:#ffffff; --accent-on-dark:#f0565b; --panel:#f4f4f2; --ink:#161616;
+  --card:#fbfaf7; --shadow:0 26px 50px -24px rgba(22,22,22,.5);
+  --foot-bg:#161616; --foot-fg:#f1f1ee;
+  --f-disp:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-hi:"Tiro Devanagari Hindi","Mukta",serif;
+  --f-body:"Mukta",system-ui,sans-serif;
+  --s-1:.86rem; --s0:1.08rem; --s1:1.3rem; --s2:1.75rem; --s3:clamp(2.1rem,4.4vw,3.4rem); --s4:clamp(2.7rem,7.6vw,6.4rem);
+  --gut:max(20px,5vw); --ease:cubic-bezier(.2,.7,.2,1);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#111111;--fg:#eeeeea;--muted:#a5a5a0;--line:#2b2b2d;--accent:#ff5a5f;--accent-ink:#161616;--accent-on-dark:#ff5a5f;--panel:#1a1a1c;--ink:#1d1d20;--card:#1c1c1e;--shadow:0 26px 50px -24px rgba(0,0,0,.95);--foot-bg:#0a0a0a;--foot-fg:#e6e6e2;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111111;--fg:#eeeeea;--muted:#a5a5a0;--line:#2b2b2d;--accent:#ff5a5f;--accent-ink:#161616;--accent-on-dark:#ff5a5f;--panel:#1a1a1c;--ink:#1d1d20;--card:#1c1c1e;--shadow:0 26px 50px -24px rgba(0,0,0,.95);--foot-bg:#0a0a0a;--foot-fg:#e6e6e2;color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.2rem;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:var(--s0);line-height:1.7;margin:0;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}
+h1,h2,h3,h4{font-family:var(--f-disp);font-weight:400;line-height:1.12;text-wrap:balance;margin:0}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:var(--gut)}
+.hi{font-family:var(--f-hi)}
+.eyebrow{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* reveal: a small rise, never hidden */
+.js .rv{transform:translateY(22px);transition:transform .9s var(--ease)}
+.js .rv.in{transform:none}
+
+.btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:99px;padding:.6rem 1.35rem;font-weight:700;font-size:1rem;line-height:1.3;text-decoration:none;border:1.5px solid var(--accent);color:var(--accent);background:transparent;transition:transform .2s var(--ease),background .2s,color .2s}
+.btn:hover{transform:translateY(-2px);background:var(--accent);color:var(--accent-ink)}
+.btn.fill{background:var(--accent);color:var(--accent-ink)}
+.btn.fill:hover{filter:brightness(1.1)}
+.btn.sm{padding:.34rem 1rem;font-size:.92rem}
+.btn .ar{transition:transform .2s var(--ease)}
+.btn:hover .ar{transform:translateX(3px)}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+.top.solid{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.4rem}
+.brand{display:block;flex:none}
+.brand img{height:40px;width:auto}
+.lg-d{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lg-l{display:none}:root:not([data-theme="light"]) .lg-d{display:block}}
+:root[data-theme="dark"] .lg-l{display:none}:root[data-theme="dark"] .lg-d{display:block}
+.top nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.7rem}
+.top nav a{text-decoration:none;font-weight:600;font-size:.98rem;position:relative;padding-block:.3rem}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.top nav a:hover::after,.top nav a.cur::after{transform:scaleX(1)}
+.right{display:flex;align-items:center;gap:.7rem}
+.ic{width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.ic svg{width:17px;height:17px}
+.burger{display:none}
+.sheet{position:fixed;inset:0;z-index:39;background:var(--bg);display:none;flex-direction:column;justify-content:center;padding:5rem var(--gut) 2rem}
+.sheet a{font-family:var(--f-disp);font-size:clamp(2rem,9vw,3rem);text-decoration:none;line-height:1.35;border-bottom:1px solid var(--line);padding-block:.3rem}
+.sheet a i{color:var(--accent)}
+body.menu .sheet{display:flex}
+body.menu{overflow:hidden}
+
+/* bookmark ribbon: how far you have read */
+.ribbon{position:fixed;top:0;right:calc(var(--gut) - 6px);z-index:41;width:16px;height:calc(4.4rem + 14px + var(--p,0)*140px);background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 9px),0 100%);pointer-events:none;display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:
+  repeating-linear-gradient(180deg,transparent 0 33px,color-mix(in srgb,var(--fg) 7%,transparent) 33px 34px)}
+.js .hero{background:none}
+#waves{position:absolute;inset:0;width:100%;height:100%;z-index:-1;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.34),#000 62%);mask-image:linear-gradient(90deg,rgba(0,0,0,.34),#000 62%)}
+.hero .wrap{padding-block:clamp(8rem,17vw,12.5rem) clamp(2.6rem,6vw,5.5rem)}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.5rem);line-height:.98;letter-spacing:-.022em;margin-block:1.3rem 1.5rem;max-width:13ch;font-weight:300}
+.hero h1 i{color:var(--accent);font-weight:400;display:block}
+.hero .hi-line{font-family:var(--f-hi);font-size:clamp(1.35rem,2.6vw,1.95rem);color:var(--muted);line-height:1.5}
+.hero .dek{font-size:clamp(1.12rem,1.6vw,1.34rem);line-height:1.6;max-width:50ch;margin-top:1rem}
+.cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.9rem}
+.htext{min-width:0;pointer-events:auto}
+.hero .wrap{position:relative;z-index:1;pointer-events:none}
+.wall{display:flex;gap:14px;position:relative;z-index:0;margin:0 0 clamp(2.4rem,6vw,3.6rem);transform:rotate(-2deg)}
+.wall .col{display:none;min-width:0;transform:translateX(calc(var(--sy,0)*-.12px))}
+.wall .col:first-child{display:block}
+.wall .trk{display:flex;width:max-content;animation:wl 44s linear infinite}
+.wall:hover .trk{animation-play-state:paused}
+.wc{display:block;flex:none;width:clamp(104px,26vw,150px);aspect-ratio:2/3;margin:0 14px 0 0;border-radius:2px 5px 5px 2px;background-size:cover;background-position:center;box-shadow:0 18px 30px -16px rgba(0,0,0,.55);transition:transform .45s var(--ease),box-shadow .45s}
+.wc:hover{transform:translateY(-8px) scale(1.04);box-shadow:0 30px 40px -18px rgba(0,0,0,.6)}
+@keyframes wl{to{transform:translateX(-50%)}}
+@keyframes wu{to{transform:translateY(-50%)}}
+@keyframes wd{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.wall .trk{animation:none}}
+.cue{display:flex;align-items:center;gap:.9rem;margin-top:clamp(2.6rem,6vw,4.6rem);font-size:var(--s-1);color:var(--muted);max-width:44ch;line-height:1.5}
+.cue svg{width:54px;height:20px;flex:none;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round}
+.cue path{stroke-dasharray:120;animation:hum 3.2s ease-in-out infinite}
+@keyframes hum{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:60}}
+
+/* genre ticker */
+.tick{border-block:1px solid var(--line);overflow:hidden;background:var(--bg)}
+.tick div{display:flex;gap:3rem;width:max-content;padding-block:.95rem;animation:slide 70s linear infinite}
+.tick:hover div{animation-play-state:paused}
+.tick span{display:inline-flex;align-items:baseline;gap:.7rem;white-space:nowrap;font-family:var(--f-hi);font-size:1.35rem}
+.tick span em{font-family:var(--f-body);font-style:normal;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tick span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-inline-start:2.3rem;align-self:center}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tick div{flex-wrap:wrap;width:auto;gap:.6rem 2rem;padding-inline:var(--gut)}.tick .dup{display:none}}
+
+/* sections */
+.sec{padding-block:clamp(4.2rem,9vw,7.5rem) 0}
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:1rem 3rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.2rem)}
+.sec-h h2{font-size:var(--s3);font-weight:300;letter-spacing:-.012em}
+.sec-h h2 i{color:var(--accent);font-weight:400}
+.sec-h p{color:var(--muted)}
+.sec-h .eyebrow{grid-column:1/-1;margin-bottom:-.3rem}
+
+/* books in three dimensions */
+.b3{display:block;--w:132px;--h:calc(var(--w)*1.5);--d:calc(var(--w)*.16);--jb:#d41f26;--jf:#fff;width:var(--w);height:var(--h);position:relative;transform-style:preserve-3d;transform:rotateY(32deg);transition:transform .8s var(--ease);font-size:calc(var(--w)*.128)}
+.b3>*{position:absolute;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.b3 .f{inset:0;transform:translateZ(calc(var(--d)/2));background:var(--jb);color:var(--jf);border-radius:1px 4px 4px 1px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;background-size:cover;background-position:center;background-image:var(--cv)}
+.b3 .f::before{content:"";position:absolute;inset:0 auto 0 0;width:6%;background:linear-gradient(90deg,rgba(0,0,0,.3),transparent)}
+.b3 .f::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgba(255,255,255,.16),transparent 40%)}
+.b3 .f svg{position:absolute;right:-7%;bottom:15%;width:72%;height:auto;opacity:.9;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.b3 .t{font-family:var(--f-hi);font-size:1em;line-height:1.28;position:relative;z-index:1}
+.b3 .a{font-size:.5em;line-height:1.35;position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:.5em}
+.b3 .a em{font-family:var(--f-disp);font-size:1.35em;font-style:italic}
+.b3 .s{top:0;left:0;width:var(--d);height:100%;transform:translateX(calc(var(--d)/-2)) rotateY(-90deg);background:var(--jb);color:var(--jf);display:grid;place-items:center;overflow:hidden}
+.b3 .s::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.34),rgba(0,0,0,.1))}
+.b3 .s span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--f-disp);font-style:italic;font-size:.55em;letter-spacing:.06em;white-space:nowrap}
+.b3 .p{top:1.2%;right:0;width:var(--d);height:97.6%;transform:translateX(calc(var(--d)/2)) rotateY(90deg);background:repeating-linear-gradient(90deg,#f6f2e8 0 1px,#d6d0c1 1px 2px)}
+.b3 .k{inset:0;transform:translateZ(calc(var(--d)/-2)) rotateY(180deg);background:var(--jb) url(img/logo-white.png) center 84%/46% no-repeat;border-radius:4px 1px 1px 4px}
+.b3.has-cover .f>*{display:none}
+.c1{--jb:#3a3d41;--cv:url(img/c-main-aksar.webp)}.c2{--jb:#8a6236;--cv:url(img/c-gaanv.webp)}.c3{--jb:#a84a3c;--cv:url(img/c-junglee.webp)}.c4{--jb:#1f7a78;--cv:url(img/c-kaaljayi.webp)}.c5{--jb:#2a6796;--cv:url(img/c-magic-box.webp)}
+
+.mood{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .55rem;margin-bottom:1.6rem}
+.mood>span{font-family:var(--f-disp);font-style:italic;font-size:1.25rem;margin-inline-end:.3rem}
+.mood button{border:1px solid var(--line);border-radius:99px;padding:.32rem 1rem;font-size:.98rem;line-height:1.4;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.mood button:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.mood button[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.shelf{position:relative;margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.shelf::-webkit-scrollbar{display:none}
+.shelf ul{list-style:none;margin:0;display:grid;grid-template-columns:repeat(5,minmax(var(--col,172px),1fr));min-width:max-content}
+#shelf{padding:2.6rem 0 0;border-bottom:3px solid var(--fg);position:relative}
+#shelf::after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--fg) 20%,transparent),transparent)}
+#shelf li{display:flex;justify-content:center;scroll-snap-align:center}
+.pick{display:flex;flex-direction:column;align-items:center;position:relative;perspective:1100px}
+.pick .b3{transform-origin:50% 100%}
+.pick:hover .b3,.pick:focus-visible .b3{transform:rotateY(16deg) translateY(-12px)}
+.pick[aria-pressed="true"] .b3{transform:rotateY(4deg) translateY(-22px) scale(1.04)}
+.pick::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);margin:.9rem 0 -4px;transform:scale(0);transition:transform .4s var(--ease)}
+.pick[aria-pressed="true"]::after{transform:scale(1)}
+.labels{padding:1.5rem 0 0}
+.labels li{text-align:center;line-height:1.35;padding-inline:.6rem}
+.labels b{display:block;font-family:var(--f-hi);font-weight:400;font-size:1.06rem}
+.labels span{font-size:.84rem;color:var(--muted)}
+
+.open{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,5rem);align-items:center;margin-top:clamp(2.6rem,5vw,4rem);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(1.5rem,4vw,3.4rem)}
+.stand{perspective:1500px;display:grid;justify-items:center;gap:1.6rem;padding-block:1.2rem;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.stand:active{cursor:grabbing}
+.stand .b3.drag{transition:none}
+.hint{font-size:var(--s-1);color:var(--muted);display:inline-flex;align-items:center;gap:.5rem}
+.hint svg{width:22px;height:14px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.stand{position:relative}
+.stand::after{content:"";position:absolute;left:50%;bottom:3.3rem;width:min(56%,300px);height:30px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(0,0,0,.38),transparent);filter:blur(7px);pointer-events:none}
+.stand .b3{--w:clamp(170px,22vw,250px);transform:rotateY(calc(24deg + var(--rx,0deg))) rotateX(var(--ry,0deg));transition:transform .25s ease-out;z-index:1}
+.b3 .tp,.b3 .bt{left:0;width:100%;height:var(--d);background:repeating-linear-gradient(0deg,#f6f2e8 0 1px,#d6d0c1 1px 2px)}
+.b3 .tp{top:0;transform:translateY(calc(var(--d)/-2)) rotateX(90deg)}
+.b3 .bt{bottom:0;transform:translateY(calc(var(--d)/2)) rotateX(-90deg)}
+.tag{display:inline-block;background:var(--accent);color:var(--accent-ink);font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;padding:.12rem .6rem}
+.open h3{font-family:var(--f-hi);font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin-top:.8rem}
+.rom{font-family:var(--f-disp);font-style:italic;font-size:var(--s1);color:var(--muted);line-height:1.35}
+.by{font-weight:700;margin-top:.7rem;line-height:1.45}
+.ds{margin-top:.8rem;max-width:56ch}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem .5rem;margin:1.1rem 0 0;padding:0;list-style:none}
+.meta li{font-size:var(--s-1);border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:.08rem .75rem;white-space:nowrap}
+.meta li.star{border-color:var(--accent);color:var(--accent);font-weight:700}
+.buy{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.3rem;align-items:center}
+.fine{font-size:var(--s-1);color:var(--muted);margin-top:1.2rem;max-width:74ch;line-height:1.55}
+.js .swap{animation:swap .55s var(--ease)}
+@keyframes swap{from{transform:translateY(10px)}to{transform:none}}
+
+/* the story, in seven postcards */
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5.5rem);align-items:start}
+.stage{position:sticky;top:max(5.6rem,calc(50vh - 15rem))}
+.deck{position:relative;aspect-ratio:3/2.15;perspective:1200px}
+.pc{position:absolute;inset:0;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);padding:6% 6.5%;display:grid;grid-template-columns:1.15fr 1fr;gap:6%;opacity:0;transform:rotateX(-14deg) translateY(18px) scale(.97);transition:opacity .5s,transform .7s var(--ease);pointer-events:none}
+.pc.on{opacity:1;transform:none}
+.pc::after{content:"";position:absolute;top:9%;bottom:9%;left:56.5%;border-left:1px dashed var(--line)}
+.pc .art{display:grid;place-items:center}
+.pc .art svg{width:100%;height:auto;stroke:var(--fg);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.pc .art .r{stroke:var(--accent)}
+.pc .side{display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.stamp{align-self:flex-end;border:1.5px dashed var(--accent);color:var(--accent);padding:.5rem .7rem .35rem;text-align:center;line-height:1.05;position:relative;transform:rotate(3deg);background:var(--card)}
+.stamp b{display:block;font-family:var(--f-disp);font-weight:400;font-size:clamp(1.3rem,2.6vw,2.1rem);white-space:nowrap}
+.stamp span{font-size:.62rem;letter-spacing:.16em;font-weight:700}
+.pc .mark{position:absolute;top:10%;right:21%;width:30%;opacity:.5;stroke:var(--fg);fill:none;stroke-width:1.2}
+.addr{display:grid;gap:.55rem}
+.addr i{display:block;height:1px;background:var(--line)}
+.addr b{font-family:var(--f-disp);font-style:italic;font-weight:400;font-size:clamp(.95rem,1.5vw,1.2rem);line-height:1.25}
+.addr span{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;line-height:1.4}
+.dots{display:flex;gap:.45rem;margin-top:1.3rem;align-items:center}
+.dots i{width:22px;height:3px;border-radius:2px;background:var(--line);transition:background .3s,width .4s var(--ease);cursor:pointer;box-sizing:content-box;padding-block:8px;background-clip:content-box}
+.dots i.on{background:var(--accent);width:44px}
+.dots span{font-size:var(--s-1);color:var(--muted);margin-inline-start:.6rem}
+.chs{list-style:none;margin:0;padding:0}
+.cart,.mdots{display:none}
+.ch{min-height:66vh;display:flex;flex-direction:column;justify-content:center;padding-block:1.5rem;transition:opacity .4s}
+.js .ch:not(.on){opacity:.42}
+.when{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap;margin-bottom:.6rem}
+.when b{font-family:var(--f-disp);font-weight:400;font-size:var(--s2);color:var(--accent);line-height:1}
+.when span{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.ch h3{font-size:clamp(1.7rem,3.2vw,2.5rem);font-weight:300;margin-bottom:.8rem}
+.ch p{max-width:52ch}
+.ch p+p{margin-top:.8rem}
+.ch q{font-family:var(--f-disp);font-style:italic;font-size:1.12em;quotes:"“" "”"}
+.ch .src{font-size:var(--s-1);color:var(--muted)}
+
+/* why books: the ink band */
+.why{background:radial-gradient(60% 80% at 12% 0%,rgba(212,31,38,.22),transparent 70%),var(--ink);color:#f4f4f1;margin-top:clamp(4.2rem,9vw,7.5rem)}
+.why .wrap{padding-block:clamp(4rem,9vw,7.5rem)}
+.why .eyebrow{color:var(--accent-on-dark)}
+.ink{font-family:var(--f-disp);font-weight:300;font-size:clamp(2rem,5.6vw,4.4rem);line-height:1.1;letter-spacing:-.015em;max-width:19ch;margin-block:1.2rem 0}
+.ink i{color:var(--accent-on-dark)}
+.js .ink span{color:rgba(244,244,241,.24);transition:color .5s}
+.js .ink span.in{color:inherit}
+.js .ink i span{color:rgba(240,86,91,.3)}
+.js .ink i span.in{color:var(--accent-on-dark)}
+.voice{margin-top:1.6rem;max-width:54ch;opacity:.86;font-size:1.12rem}
+.voice q{font-family:var(--f-disp);font-style:italic;font-size:1.15em;quotes:"“" "”"}
+.reasons{list-style:none;margin:clamp(2.6rem,6vw,4.4rem) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.16)}
+.reasons li{padding:1.9rem 1.8rem 2rem 0;border-bottom:1px solid rgba(255,255,255,.16);position:relative;transition:background .3s}
+.reasons li:not(:nth-child(3n+1)){padding-inline-start:1.8rem;border-inline-start:1px solid rgba(255,255,255,.16)}
+.reasons li::before{content:"";position:absolute;top:-1px;left:0;height:2px;width:0;background:var(--accent-on-dark);transition:width .6s var(--ease)}
+.reasons li:hover::before{width:100%}
+.reasons .n{font-family:var(--f-disp);font-style:italic;font-size:1.1rem;color:var(--accent-on-dark)}
+.reasons h3{font-size:1.55rem;line-height:1.2;margin:.4rem 0 .6rem}
+.reasons p{opacity:.82;font-size:1.02rem;line-height:1.6}
+.reasons cite{display:block;font-style:normal;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;opacity:.56;margin-top:.9rem;font-weight:600;line-height:1.5}
+
+/* trade the scroll for a shelf */
+.trade{margin-top:clamp(2.6rem,6vw,4.4rem);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:clamp(1.4rem,4vw,2.8rem);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1.6rem,5vw,4rem);align-items:center;background:rgba(255,255,255,.03)}
+.trade h3{font-size:clamp(1.7rem,3.4vw,2.6rem);font-weight:300;line-height:1.12}
+.trade h3 i{color:var(--accent-on-dark)}
+.trade label{display:block;margin-top:1rem;opacity:.86}
+.trade input[type=range]{width:100%;margin-top:1.1rem;accent-color:var(--accent-on-dark);height:28px;cursor:pointer}
+.trade output{display:block;font-family:var(--f-disp);font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;margin-top:.5rem}
+.trade output small{font-family:var(--f-body);font-size:.95rem;opacity:.7}
+.trade .assume{font-size:var(--s-1);opacity:.6;margin-top:.9rem;line-height:1.5}
+.reads{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.reads li{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;align-items:baseline}
+.reads .n{font-family:var(--f-hi);font-size:1.25rem;line-height:1.3}
+.reads .n small{font-family:var(--f-body);font-size:.8rem;opacity:.6;margin-inline-start:.4rem}
+.reads .d{font-weight:700;color:var(--accent-on-dark);white-space:nowrap}
+.reads .bar{grid-column:1/-1;height:8px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden}
+.reads .bar i{display:block;height:100%;width:0;background:var(--accent-on-dark);border-radius:99px;transition:width .6s var(--ease)}
+.sum{margin-top:1.4rem;font-family:var(--f-disp);font-size:1.3rem;line-height:1.35}
+.sum b{font-weight:400;color:var(--accent-on-dark)}
+/* writers and their threads */
+.loom{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:0 clamp(5rem,16vw,13rem)}
+.loom svg.th{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;max-width:none}
+.th path{fill:none;stroke:var(--fg);stroke-opacity:.2;stroke-width:1.2;transition:stroke .3s,stroke-opacity .3s,stroke-width .3s}
+.th path.hot{stroke:var(--accent);stroke-opacity:1;stroke-width:2}
+.loom.lit .th path:not(.hot){stroke-opacity:.06}
+.loom ul{list-style:none;margin:0;padding:0;display:grid;align-content:space-between;gap:.2rem;position:relative;z-index:1}
+.wr{display:grid;grid-template-columns:auto 1fr;gap:.1rem 1rem;align-items:center;width:100%;padding:.75rem .9rem .75rem 0;border-bottom:1px solid var(--line);transition:opacity .3s,border-color .3s}
+.av{grid-row:1/3;width:46px;height:46px;border-radius:50%;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;font-family:var(--f-disp);font-size:1.15rem;line-height:1;transition:background .3s,color .3s,border-color .3s;background-size:cover;background-position:center}
+.wr b{font-family:var(--f-disp);font-weight:400;font-size:1.32rem;line-height:1.2}
+.wr span{font-size:.92rem;color:var(--muted);line-height:1.4}
+.wr.hot .av,.wr:hover .av{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.wr.hot{border-color:var(--accent)}
+.lb{display:block;width:100%;padding:1rem 0 1rem 1.1rem;border-inline-start:3px solid var(--line);transition:border-color .3s,opacity .3s,transform .3s var(--ease)}
+.lb b{display:block;font-family:var(--f-hi);font-weight:400;font-size:1.45rem;line-height:1.3}
+.lb span{font-size:.92rem;color:var(--muted)}
+.lb.hot,.lb:hover{border-color:var(--accent);transform:translateX(4px)}
+.loom.lit .wr:not(.hot),.loom.lit .lb:not(.hot){opacity:.35}
+.note{margin-top:2.4rem;display:grid;grid-template-columns:auto 1fr;gap:.3rem 1.3rem;max-width:76ch;border-inline-start:3px solid var(--accent);padding:.2rem 0 .2rem 1.3rem}
+.note b{grid-column:1/-1;font-family:var(--f-disp);font-weight:400;font-size:var(--s1)}
+.note span{grid-column:1/-1;color:var(--muted)}
+
+/* books that came before the imprint */
+.back{list-style:none;margin:0;padding:0 0 .4rem;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(.9rem,2vw,1.6rem)}
+.back li{min-width:0;perspective:700px}
+.back img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:2px 4px 4px 2px;box-shadow:0 14px 26px -14px rgba(0,0,0,.55);transition:transform .45s var(--ease),box-shadow .45s;transform-origin:50% 100%}
+.back li:hover img{transform:translateY(-10px) rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg));box-shadow:0 26px 34px -16px rgba(0,0,0,.6)}
+.back b{display:block;font-family:var(--f-disp);font-weight:400;font-size:1.08rem;line-height:1.25;margin-top:.9rem}
+.back span{display:block;font-size:.84rem;color:var(--muted);line-height:1.4;margin-top:.15rem}
+@media (max-width:999px){.back{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:560px){.back{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:42%;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut);padding-top:12px}.back li{scroll-snap-align:start}}
+/* recognition */
+.rec{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.6rem,4vw,3rem);align-items:stretch}
+.laurel{background:var(--accent);color:var(--accent-ink);border-radius:14px;padding:clamp(1.6rem,4vw,3rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem;position:relative;overflow:hidden}
+.laurel svg{width:74px;height:74px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.laurel .big{position:absolute;right:-6%;bottom:-18%;width:62%;height:auto;opacity:.13;stroke-width:.8}
+.laurel h3{font-size:clamp(1.8rem,3.6vw,2.9rem);font-weight:300;line-height:1.1}
+.laurel p{opacity:.92;max-width:46ch;margin-top:.8rem}
+.laurel a{font-weight:700;font-size:.95rem}
+.side2{display:grid;gap:clamp(1.6rem,4vw,2.4rem);align-content:start}
+.sub{font-family:var(--f-body);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
+.rate{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.rate li{display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;align-items:baseline}
+.rate .n{font-family:var(--f-hi);font-size:1.12rem}
+.rate .v{font-weight:700;color:var(--accent);white-space:nowrap}
+.rate .v small{color:var(--muted);font-weight:400}
+.rate .bar{grid-column:1/-1;height:6px;background:var(--panel);border-radius:99px;overflow:hidden}
+.rate .bar i{display:block;height:100%;width:var(--w);background:var(--accent);border-radius:99px}
+.js .rv .rate .bar i{width:0;transition:width 1.4s var(--ease) .2s}
+.js .rv.in .rate .bar i{width:var(--w)}
+.press{list-style:none;margin:0;padding:0}
+.press li{border-top:1px solid var(--line)}
+.press a{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;align-items:center;padding-block:.75rem;text-decoration:none}
+.press .o{grid-column:1;font-size:.74rem;font-weight:700;color:var(--accent);letter-spacing:.1em;text-transform:uppercase}
+.press b{grid-column:1;font-family:var(--f-disp);font-weight:400;font-size:1.14rem;line-height:1.3}
+.press .ar{grid-column:2;grid-row:1/3;color:var(--accent);transition:transform .25s var(--ease)}
+.press a:hover .ar{transform:translate(3px,-3px)}
+
+/* next, and the wider world */
+.next{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:nx;border-block:1px solid var(--line)}
+.next li{counter-increment:nx;padding:1.8rem 1.6rem 1.9rem 0}
+.next li+li{padding-inline-start:1.6rem;border-inline-start:1px solid var(--line)}
+.next li::before{content:"0" counter(nx);font-family:var(--f-disp);font-style:italic;color:var(--accent);font-size:1.1rem}
+.next b{display:block;font-family:var(--f-disp);font-weight:400;font-size:1.6rem;line-height:1.2;margin:.3rem 0 .5rem}
+.next span{color:var(--muted)}
+.uni{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.uni a{display:block;height:100%;border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.3rem 1.3rem;text-decoration:none;transition:border-color .25s,transform .25s var(--ease),background .25s}
+.uni a:hover{border-color:var(--accent);transform:translateY(-3px)}
+.uni b{font-family:var(--f-disp);font-weight:400;font-size:1.35rem;display:block;line-height:1.25}
+.uni span{color:var(--muted);font-size:.97rem;line-height:1.5;display:block;margin-top:.3rem}
+.uni .here a{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.uni .here span{color:inherit;opacity:.92}
+
+.booti{height:10px;margin-top:clamp(4.2rem,9vw,7.5rem);background:
+  radial-gradient(circle at 6px 5px,var(--accent) 2px,transparent 2.5px) 0 0/24px 10px repeat-x,
+  radial-gradient(circle at 18px 5px,var(--accent) 1.5px,transparent 2px) 0 0/24px 10px repeat-x}
+footer{background:var(--foot-bg);color:var(--foot-fg)}
+footer .wrap{padding-block:clamp(3rem,7vw,5rem) 2rem}
+
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.credit{margin-top:clamp(2rem,5vw,3rem);padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:.6rem 2rem;flex-wrap:wrap;font-size:var(--s-1)}
+footer p.credit{max-width:none;opacity:1}
+.credit span{opacity:.72}
+.credit a{color:var(--foot-fg);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+footer p{font-size:var(--s-1);opacity:.72;max-width:46ch;line-height:1.6}
+footer h4{font-family:var(--f-body);font-weight:700;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;opacity:.56;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+footer a{color:inherit;text-decoration:none}
+footer a:hover{color:var(--accent-on-dark)}
+.gcf img{height:52px;width:auto;margin-top:.5rem}
+
+@media (min-width:1000px){.ribbon{display:block}.right{margin-inline-end:26px}#shelf .b3{--w:150px}
+  .htext{max-width:55%}
+  .wall{position:absolute;margin:0;top:-16%;bottom:-16%;left:56%;right:-4%;gap:20px;transform:rotate(8deg);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24%);mask-image:linear-gradient(90deg,transparent 0,#000 24%)}
+  .wall .col,.wall .col:first-child{display:block;flex:1;transform:translateY(calc(var(--sy,0)*var(--k,0)*1px))}
+  .wall .trk{flex-direction:column;width:auto;animation:wu 50s linear infinite}
+  .wall .col:nth-child(2) .trk{animation:wd 62s linear infinite}
+  .wall .col:nth-child(3) .trk{animation-duration:56s}
+  .wall:hover .trk{animation-play-state:paused}
+  .wc{width:100%;margin:0 0 20px}
+  .wc:hover{transform:scale(1.07) rotate(-8deg)}
+  .hero::after{content:"";position:absolute;left:50%;right:0;bottom:0;height:110px;background:linear-gradient(0deg,var(--bg),transparent);pointer-events:none;z-index:1}
+  .hero::before{content:"";position:absolute;left:50%;right:0;top:0;height:150px;background:linear-gradient(180deg,var(--bg) 30%,transparent);pointer-events:none;z-index:1}
+}
+@media (max-width:999px){
+  .shelf{--col:146px}
+  #shelf .b3{--w:118px}
+  .top nav,.right .btn{display:none}
+  .burger{display:grid}
+  .reasons{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reasons li:not(:nth-child(3n+1)){padding-inline-start:0;border-inline-start:0}
+  .reasons li:nth-child(even){padding-inline-start:1.6rem;border-inline-start:1px solid rgba(255,255,255,.16)}
+  .uni{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .sec-h{grid-template-columns:1fr}
+  .open{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .stage{position:relative;top:0;display:none}
+  .chs{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-inline:calc(var(--gut)*-1);padding:.4rem var(--gut) 1rem}
+  .chs::-webkit-scrollbar{display:none}
+  .ch{min-height:0;flex:0 0 min(84%,26rem);scroll-snap-align:center;justify-content:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.3rem 1.3rem 1.5rem;box-shadow:0 18px 30px -24px rgba(0,0,0,.5)}
+  .cart{display:block;border-bottom:1px dashed var(--line);padding-bottom:1rem;margin-bottom:1.1rem}
+  .cart svg{height:92px;width:auto;margin-inline:auto;stroke:var(--fg);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .cart .r{stroke:var(--accent)}
+  .mdots{display:flex;align-items:center;gap:.4rem;margin-top:.4rem}
+  .mdots i{width:18px;height:3px;border-radius:2px;background:var(--line);transition:background .3s,width .4s var(--ease)}
+  .mdots i.on{background:var(--accent);width:36px}
+  .mdots span{font-size:var(--s-1);color:var(--muted);margin-inline-start:.6rem}
+  .trade{grid-template-columns:1fr}
+  .js .ch:not(.on){opacity:1}
+  .loom{grid-template-columns:1fr}
+  .loom svg.th,.loom .books{display:none}
+  .rec{grid-template-columns:1fr}
+  .next{grid-template-columns:1fr}
+  .next li{padding-inline:0}
+  .next li+li{padding-inline-start:0;border-inline-start:0;border-top:1px solid var(--line)}
+  .fg{grid-template-columns:1fr 1fr}
+  .fg>div:first-child{grid-column:1/-1}
+}
+@media (max-width:560px){
+  .reasons{grid-template-columns:1fr}
+  .reasons li,.reasons li:nth-child(even){padding-inline:0;border-inline-start:0}
+  .uni{grid-template-columns:1fr}
+  #shelf .b3{--w:112px}
+  .shelf{--col:142px}
+  .brand img{height:34px}
+  .hero h1{letter-spacing:-.015em}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="laurel" viewBox="0 0 80 80"><path d="M40 70C22 66 12 52 12 34M40 70c18-4 28-18 28-36"/><path d="M12 34c-1-7 2-12 6-15 1 6 0 11-6 15zM14 46c-4-5-4-11-2-16 4 4 6 9 2 16zM20 57c-6-3-8-9-8-14 5 2 9 6 8 14zM29 65c-6-1-10-5-12-10 6 0 11 3 12 10zM68 34c1-7-2-12-6-15-1 6 0 11 6 15zM66 46c4-5 4-11 2-16-4 4-6 9-2 16zM60 57c6-3 8-9 8-14-5 2-9 6-8 14zM51 65c6-1 10-5 12-10-6 0-11 3-12 10z"/><path d="M40 22l3.6 7.6 8.2 1-6 5.7 1.5 8.2-7.3-4-7.3 4 1.5-8.2-6-5.7 8.2-1z"/></symbol>
+</svg>
+
+<div class="ribbon" id="ribbon" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Slow Imprint, home"><img class="lg-l" src="img/logo-black.png" alt="Slow Imprint" width="900" height="290"><img class="lg-d" src="img/logo-white.png" alt="Slow Imprint" width="900" height="290"></a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#story">How it began</a></li>
+      <li><a href="#why">Why books</a></li>
+      <li><a href="#writers">Writers</a></li>
+      <li><a href="#news">Recognition</a></li>
+    </ul></nav>
+    <div class="right">
+      <a class="btn sm fill" href="#books">Buy the books</a>
+      <button class="ic" id="theme-toggle" type="button" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"></path></svg></button>
+      <button class="ic burger" id="menu-toggle" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg></button>
+    </div>
+  </div>
+</header>
+<nav class="sheet" id="sheet" aria-label="Menu">
+  <a href="#books">The <i>books</i></a>
+  <a href="#story">How it <i>began</i></a>
+  <a href="#why">Why <i>books</i></a>
+  <a href="#writers">The <i>writers</i></a>
+  <a href="#news">Recognition</a>
+  <a href="#universe">The Slow <i>universe</i></a>
+</nav>
+
+<main id="home">
+
+<section class="hero">
+  <canvas id="waves" aria-hidden="true"></canvas>
+  <div class="wrap">
+   <div class="htext">
+    <p class="eyebrow">A publishing house from the Slow Movement</p>
+    <h1>For years, you heard these stories. <i>Now hold them.</i></h1>
+    <p class="hi-line">कहानियाँ, जो अब किताबों में हैं</p>
+    <p class="dek">Slow Imprint publishes Hindi books chosen and presented by Neelesh Misra: poetry, essays, love stories, mythology and tales for children. Books to read at your own pace.</p>
+    <div class="cta"><a class="btn fill" href="#books">Go to the shelf <span class="ar" aria-hidden="true">→</span></a><a class="btn" href="#story">Read how it began</a></div>
+    <p class="cue"><svg viewBox="0 0 54 20" aria-hidden="true"><path d="M2 10c5-9 8-9 13 0s8 9 13 0 8-9 13 0 8 9 11 0"></path></svg><span>The lines behind this page are a voice. Touch them and they stir. Scroll, and they settle into print.</span></p>
+   </div>
+  </div>
+  <div class="wall" id="wall" aria-hidden="true">
+    <div class="col" style="--k:-.10"><div class="trk"><button class="wc" type="button" tabindex="-1" data-b="0" style="background-image:url(img/c-main-aksar.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="1" style="background-image:url(img/c-gaanv.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="2" style="background-image:url(img/c-junglee.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="3" style="background-image:url(img/c-kaaljayi.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="4" style="background-image:url(img/c-magic-box.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="0" style="background-image:url(img/c-main-aksar.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="1" style="background-image:url(img/c-gaanv.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="2" style="background-image:url(img/c-junglee.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="3" style="background-image:url(img/c-kaaljayi.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="4" style="background-image:url(img/c-magic-box.webp)"></button></div></div>
+    <div class="col" style="--k:.13"><div class="trk"><button class="wc" type="button" tabindex="-1" data-b="3" style="background-image:url(img/c-kaaljayi.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="0" style="background-image:url(img/c-main-aksar.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="4" style="background-image:url(img/c-magic-box.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="2" style="background-image:url(img/c-junglee.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="1" style="background-image:url(img/c-gaanv.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="3" style="background-image:url(img/c-kaaljayi.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="0" style="background-image:url(img/c-main-aksar.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="4" style="background-image:url(img/c-magic-box.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="2" style="background-image:url(img/c-junglee.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="1" style="background-image:url(img/c-gaanv.webp)"></button></div></div>
+    <div class="col" style="--k:-.06"><div class="trk"><button class="wc" type="button" tabindex="-1" data-b="2" style="background-image:url(img/c-junglee.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="4" style="background-image:url(img/c-magic-box.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="1" style="background-image:url(img/c-gaanv.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="0" style="background-image:url(img/c-main-aksar.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="3" style="background-image:url(img/c-kaaljayi.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="2" style="background-image:url(img/c-junglee.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="4" style="background-image:url(img/c-magic-box.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="1" style="background-image:url(img/c-gaanv.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="0" style="background-image:url(img/c-main-aksar.webp)"></button><button class="wc" type="button" tabindex="-1" data-b="3" style="background-image:url(img/c-kaaljayi.webp)"></button></div></div>
+  </div>
+</section>
+
+<div class="tick" aria-label="What we publish">
+  <div>
+    <span>कविता <em>Poetry</em></span><span>निबंध <em>Essays</em></span><span>प्रेम कहानियाँ <em>Love stories</em></span><span>पौराणिक कथाएँ <em>Mythology</em></span><span>बच्चों की कहानियाँ <em>For children</em></span><span>हिंदी में <em>Hindi first</em></span>
+    <span class="dup" aria-hidden="true">कविता <em>Poetry</em></span><span class="dup" aria-hidden="true">निबंध <em>Essays</em></span><span class="dup" aria-hidden="true">प्रेम कहानियाँ <em>Love stories</em></span><span class="dup" aria-hidden="true">पौराणिक कथाएँ <em>Mythology</em></span><span class="dup" aria-hidden="true">बच्चों की कहानियाँ <em>For children</em></span><span class="dup" aria-hidden="true">हिंदी में <em>Hindi first</em></span>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="sec" id="books">
+    <div class="sec-h rv">
+      <p class="eyebrow">The shelf</p>
+      <h2>Five books so far. <i>Pick one up.</i></h2>
+      <p>Every title is chosen and presented by Neelesh Misra. Choose a book to open it, then drag the cover to turn it around in your hands.</p>
+    </div>
+
+    <div class="mood rv" id="mood" role="group" aria-label="Help me choose a book"><span>Not sure where to start? I want</span><button type="button" data-b="0" aria-pressed="false">a poem to sit with</button><button type="button" data-b="1" aria-pressed="false">to go back to the village</button><button type="button" data-b="2" aria-pressed="false">a love story</button><button type="button" data-b="3" aria-pressed="false">old tales, retold</button><button type="button" data-b="4" aria-pressed="false">a story to read to a child</button></div>
+
+    <div class="shelf rv">
+      <ul id="shelf">
+        <li><button class="pick" type="button" data-b="0" aria-pressed="true" aria-label="Main Aksar Sochta Hoon by Neelesh Misra"><span class="b3 c1" aria-hidden="true"><span class="f"></span><span class="s"></span><span class="p"></span><span class="k"></span></span></button></li>
+        <li><button class="pick" type="button" data-b="1" aria-pressed="false" aria-label="Gaanv Se Bees Postcard by Shiv Balak Misra"><span class="b3 c2" aria-hidden="true"><span class="f"></span><span class="s"></span><span class="p"></span><span class="k"></span></span></button></li>
+        <li><button class="pick" type="button" data-b="2" aria-pressed="false" aria-label="Junglee Phoolon Si Ladki by Anulata Raj Nair"><span class="b3 c3" aria-hidden="true"><span class="f"></span><span class="s"></span><span class="p"></span><span class="k"></span></span></button></li>
+        <li><button class="pick" type="button" data-b="3" aria-pressed="false" aria-label="Kaaljayi by four writers"><span class="b3 c4" aria-hidden="true"><span class="f"></span><span class="s"></span><span class="p"></span><span class="k"></span></span></button></li>
+        <li><button class="pick" type="button" data-b="4" aria-pressed="false" aria-label="Magic Box, stories for children"><span class="b3 c5" aria-hidden="true"><span class="f"></span><span class="s"></span><span class="p"></span><span class="k"></span></span></button></li>
+      </ul>
+      <ul class="labels" aria-hidden="true">
+        <li><b>मैं अक्सर सोचता हूँ</b><span>Neelesh Misra</span></li>
+        <li><b>गाँव से बीस पोस्टकार्ड</b><span>Shiv Balak Misra</span></li>
+        <li><b>जंगली फूलों सी लड़की</b><span>Anulata Raj Nair</span></li>
+        <li><b>कालजयी</b><span>Four writers</span></li>
+        <li><b>मैजिक बॉक्स</b><span>Four writers</span></li>
+      </ul>
+    </div>
+
+    <article class="open rv" id="open" aria-live="polite">
+      <div class="stand" id="stand"><span class="b3 c1" id="big" aria-hidden="true"><span class="f"></span><span class="s"></span><span class="p"></span><span class="k"></span><span class="tp"></span><span class="bt"></span></span><span class="hint"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7h20M5 3 1 7l4 4M17 3l4 4-4 4"></path></svg>Drag to turn the book around</span></div>
+      <div id="open-body">
+        <span class="tag" id="o-tag">Poetry · Award winner</span>
+        <h3 id="o-hi">मैं अक्सर सोचता हूँ</h3>
+        <p class="rom" id="o-rom">Main Aksar Sochta Hoon</p>
+        <p class="by" id="o-by">Neelesh Misra</p>
+        <p class="ds" id="o-ds">His first book of poems, after years of writing songs. Free verse, ghazals and songs on love, nostalgia, city life, the search for roots and the worries of our time. A QR code on the cover plays them in his own voice.</p>
+        <ul class="meta" id="o-meta"><li class="star">★ 4.6 from 55 readers</li><li>Hindi</li><li>Paperback and Kindle</li><li>Kriti Samman, Hindi Bestseller 2025</li></ul>
+        <div class="buy" id="o-buy"><a class="btn fill" href="https://www.amazon.in/dp/9360452548">Amazon</a><a class="btn" href="https://www.amazon.in/dp/B0DVZ6RPPD">Kindle</a><a class="btn" href="https://www.crossword.in/products/main-aksar-sochta-hoon-hindi">Crossword</a></div>
+      </div>
+    </article>
+    <p class="fine">Reader ratings are from Amazon.in, November 2026.</p>
+  </section>
+
+  <section class="sec" id="story">
+    <div class="sec-h rv">
+      <p class="eyebrow">How it began</p>
+      <h2>A long walk to school, a fossil, and a <i>secret manuscript.</i></h2>
+      <p>Slow Imprint exists because of one man's book. His story starts seventy-five years before the launch.</p>
+    </div>
+    <div class="story">
+      <div class="stage" aria-hidden="true">
+        <div class="deck" id="deck">
+          <div class="pc on"><div class="art"><svg viewBox="0 0 120 90"><path d="M8 80C30 76 22 54 44 52s20-20 40-22 18-14 28-18" stroke-dasharray="3 5"/><circle class="r" cx="8" cy="80" r="3.5"/><path d="M112 12V2l-9 3.5 9 3.5" class="r"/><path d="M2 88h116M20 88c2-8 6-8 8 0M82 88c3-12 9-12 12 0"/></svg></div><div class="side"><span class="stamp"><b>c. 1949</b><span>INDIA</span></span><div class="addr"><b>A boy walks to school</b><i></i><span>Deora, Uttar Pradesh</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
+          <div class="pc"><div class="art"><svg viewBox="0 0 120 90"><path d="M14 45C40 14 80 14 106 45 80 76 40 76 14 45z"/><path class="r" d="M14 45h92"/><path d="M30 45l8-14M30 45l8 14M44 45l8-20M44 45l8 20M60 45l6-23M60 45l6 23M76 45l5-20M76 45l5 20M90 45l4-12M90 45l4 12"/></svg></div><div class="side"><span class="stamp"><b>1967</b><span>CANADA</span></span><div class="addr"><b>The first imprint</b><i></i><span>Mistaken Point, Newfoundland</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
+          <div class="pc"><div class="art"><svg viewBox="0 0 120 90"><path d="M12 46L60 12l48 34"/><path d="M22 40v40h76V40"/><path class="r" d="M52 80V58h16v22"/><path d="M30 52h12v10H30zM78 52h12v10H78zM4 80h112"/><path d="M24 36l6-5M36 28l6-5M48 20l6-5M72 20l-6-5M84 28l-6-5M96 36l-6-5" /></svg></div><div class="side"><span class="stamp"><b>1972</b><span>INDIA</span></span><div class="addr"><b>The promise kept</b><i></i><span>Kunaura, near Lucknow</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
+          <div class="pc"><div class="art"><svg viewBox="0 0 120 90"><rect x="14" y="30" width="92" height="50" rx="5"/><circle cx="42" cy="55" r="15"/><circle cx="42" cy="55" r="6"/><path d="M68 44h28M68 54h28"/><circle class="r" cx="82" cy="68" r="4.5"/><path d="M30 30L76 6"/><path class="r" d="M92 16c4 3 4 8 0 11M100 10c7 6 7 16 0 22"/></svg></div><div class="side"><span class="stamp"><b>2011</b><span>ON AIR</span></span><div class="addr"><b>A son who tells stories</b><i></i><span>Yaadon Ka Idiot Box, BIG FM</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
+          <div class="pc"><div class="art"><svg viewBox="0 0 120 90"><path d="M26 22h54v60H26z"/><path d="M34 14h54v60" /><path d="M36 36h34M36 46h34M36 56h34M36 66h20"/><path class="r" d="M96 34l12 12-30 30-14 3 3-15z"/></svg></div><div class="side"><span class="stamp"><b>2 years</b><span>IN SECRET</span></span><div class="addr"><b>The hidden manuscript</b><i></i><span>Twenty essays, at home</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
+          <div class="pc"><div class="art"><svg viewBox="0 0 120 90"><path class="r" d="M16 20h14v60H16z"/><path d="M34 12h16v68H34zM54 24h12v56H54zM70 16h16v64H70z"/><path d="M90 28l13-4 14 54-13 4z"/><path d="M6 80h112M40 22h4M40 28h4M76 26h4"/></svg></div><div class="side"><span class="stamp"><b>18 Nov 2024</b><span>NEW DELHI</span></span><div class="addr"><b>Five books, one evening</b><i></i><span>India International Centre</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
+          <div class="pc"><div class="art"><svg viewBox="0 0 80 80"><use class="r" href="#laurel"></use></svg></div><div class="side"><span class="stamp"><b>28 May 2026</b><span>NEW DELHI</span></span><div class="addr"><b>A first laurel</b><i></i><span>Dainik Jagran Kriti Samman</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
+        </div>
+        <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><span id="count">Postcard 1 of 7</span></div>
+      </div>
+
+      <ol class="chs" id="chs">
+        <li class="ch on">
+          <p class="when"><b>c. 1949</b><span>Deora, Uttar Pradesh</span></p>
+          <h3>A boy walks to school</h3>
+          <p>Shiv Balak Misra grows up in Deora, a village with no school across some 400 square kilometres. From the age of ten he walks for hours every day to reach one.</p>
+          <p>On the way he keeps asking why his village has no school. Nobody has an answer for him.</p>
+        </li>
+        <li class="ch">
+          <p class="when"><b>1967</b><span>Mistaken Point, Newfoundland</span></p>
+          <h3>The first imprint</h3>
+          <p>A scholarship takes him to Canada to study geology. Mapping rocks on the Newfoundland coast, he finds the impressions of soft-bodied creatures pressed into stone about 565 million years ago.</p>
+          <p>One of them now carries his name, <i>Fractofusus misrai</i>. The cliff where he found it is a UNESCO World Heritage Site.</p>
+        </li>
+        <li class="ch">
+          <p class="when"><b>1972</b><span>Kunaura, near Lucknow</span></p>
+          <h3>The promise kept</h3>
+          <p>He could have stayed in Canada. He comes home, and with his wife Nirmala Misra opens Bharatiya Gramin Vidyalaya under a thatched roof, paid for with what he saved abroad.</p>
+          <p>She goes from house to house, asking parents to send their children.</p>
+        </li>
+        <li class="ch">
+          <p class="when"><b>2011</b><span>On air</span></p>
+          <h3>A son who tells stories</h3>
+          <p>Their son Neelesh spends two decades as a reporter, then finds the radio. In 2011 he gathers a group of writers, the Mandali, to write the stories he narrates on Yaadon Ka Idiot Box.</p>
+          <p>Millions listen. Hundreds write to say the stories carried them through hard days. And they keep asking him for books.</p>
+        </li>
+        <li class="ch">
+          <p class="when"><b>Two years</b><span>In secret</span></p>
+          <h3>The hidden manuscript</h3>
+          <p>Dr Misra, now in his eighties, writes quietly for two years: twenty essays on the villages he knows. Then he tells his son he plans to print it himself. <q>I'll foot the bill if it is too expensive,</q> he says.</p>
+          <p>Neelesh cannot accept that. His father's book will have a proper publisher, even if he has to start one.</p>
+          <p class="src">As Neelesh Misra told the audience at the launch, reported by PTI.</p>
+        </li>
+        <li class="ch">
+          <p class="when"><b>18 Nov 2024</b><span>India International Centre, New Delhi</span></p>
+          <h3>Five books, one evening</h3>
+          <p>Slow Imprint opens with five Hindi books, published with Eka, the language imprint of Westland Books. The essays are among them, titled Gaanv Se Bees Postcard.</p>
+          <p>On stage, the voice from the radio introduces himself the way he always has, as a storyteller. He reads from every book and sings a song from an album still in the making.</p>
+        </li>
+        <li class="ch">
+          <p class="when"><b>28 May 2026</b><span>New Delhi</span></p>
+          <h3>A first laurel</h3>
+          <p>Main Aksar Sochta Hoon, Neelesh Misra's first book of poems, receives the Dainik Jagran Kriti Samman as a Hindi bestseller of 2025.</p>
+          <p>It sits on the same shelf as twenty postcards from a village.</p>
+        </li>
+      </ol>
+    </div>
+    <p class="mdots" id="mdots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><span>Swipe through the seven postcards</span></p>
+  </section>
+</div>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <p class="eyebrow">Why books</p>
+    <p class="ink" id="ink">A story on the radio is gone when it ends. A book stays on the shelf and <i>waits for you.</i></p>
+    <p class="voice">Neelesh Misra has said he looks forward to being <q>both an author, and a reader</q> of Slow Imprint. These are the reasons he has given, in interviews and on stage, for moving from the microphone to the printing press.</p>
+    <ol class="reasons">
+      <li class="rv"><span class="n">01</span><h3>Because listeners asked</h3><p>After more than a decade of audio stories heard by millions, one request kept coming back: put them in a book. The imprint is the answer.</p><cite>Announcing the imprint, November 2024</cite></li>
+      <li class="rv"><span class="n">02</span><h3>Because a book lets you set the pace</h3><p>When his radio stories were first collected in print, the page kept the closeness of the voice and let readers take their time. Slow, as he describes it, is a way of living: choosing calmer, more deliberate things to read, eat and do.</p><cite>neeleshmisra.com · Storm the Norm podcast, 2021</cite></li>
+      <li class="rv"><span class="n">03</span><h3>Because stories do more than entertain</h3><p>Listeners have told him his stories helped them through depression, exam pressure and difficult relationships. He has said stories help children feel less anxious.</p><cite>PTI, 2017 · Khaleej Times, 2025</cite></li>
+      <li class="rv"><span class="n">04</span><h3>Because the scroll is winning</h3><p>He argues that short videos have pulled capable people into hours of scrolling, at the cost of real conversation. A paperback and a cup of chai is the oldest way out.</p><cite>Khaleej Times, December 2025</cite></li>
+      <li class="rv"><span class="n">05</span><h3>Because Hindi readers come first</h3><p>The list begins in Hindi, in every genre, for children and for adults. English titles are planned next, for a wider readership.</p><cite>Minakshi Thakur, Westland Books, November 2024</cite></li>
+      <li class="rv"><span class="n">06</span><h3>Because some books deserve a proper launch</h3><p>A geologist's essays on village life were about to be printed at his own expense. They became the first reason this imprint exists.</p><cite>At the launch, November 2024</cite></li>
+    </ol>
+
+    <div class="trade rv" id="trade">
+      <div>
+        <p class="eyebrow">Try it</p>
+        <h3>Trade the scroll for <i>a shelf.</i></h3>
+        <label for="mins">How long do you scroll on your phone each day?</label>
+        <input type="range" id="mins" min="10" max="180" step="5" value="60">
+        <output id="mins-o" for="mins">1 hour <small>a day</small></output>
+        <p class="assume">Worked out at an unhurried 40 pages an hour. Page counts as booksellers list them.</p>
+      </div>
+      <div>
+        <ul class="reads" id="reads">
+          <li data-p="232"><span class="n">गाँव से बीस पोस्टकार्ड<small>232 pages</small></span><span class="d num">6 days</span><span class="bar"><i></i></span></li>
+          <li data-p="192"><span class="n">जंगली फूलों सी लड़की<small>192 pages</small></span><span class="d num">5 days</span><span class="bar"><i></i></span></li>
+          <li data-p="176"><span class="n">कालजयी<small>176 pages</small></span><span class="d num">5 days</span><span class="bar"><i></i></span></li>
+        </ul>
+        <p class="sum" id="sum">Spend that time reading and all three are finished in <b>15 days</b>. In a year, that is about <b>73 books</b> this size.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="sec" id="writers">
+    <div class="sec-h rv">
+      <p class="eyebrow">The writers</p>
+      <h2>Nine writers, five books, <i>one circle.</i></h2>
+      <p>Follow a thread from a writer to the books they wrote. Choose a book to open it on the shelf.</p>
+    </div>
+    <div class="loom rv" id="loom">
+      <svg class="th" id="threads" aria-hidden="true"></svg>
+      <ul class="people">
+        <li><button class="wr" type="button" data-books="0"><span class="av" aria-hidden="true">NM</span><b>Neelesh Misra</b><span>Founder and poet. Reporter for two decades, then lyricist and radio storyteller.</span></button></li>
+        <li><button class="wr" type="button" data-books="1"><span class="av" aria-hidden="true">SM</span><b>Shiv Balak Misra</b><span>Geologist who came home to start a village school. The reason the imprint exists.</span></button></li>
+        <li><button class="wr" type="button" data-books="2 3 4"><span class="av" aria-hidden="true">AN</span><b>Anulata Raj Nair</b><span>Leads the Mandali, with more than 350 radio stories. Writer on three of the five books.</span></button></li>
+        <li><button class="wr" type="button" data-books="3"><span class="av" aria-hidden="true">CN</span><b>Chhavi Nigam</b><span>Teaches political science in Lucknow. More than 500 published pieces.</span></button></li>
+        <li><button class="wr" type="button" data-books="3"><span class="av" aria-hidden="true">VJ</span><b>Vrishali Jain</b><span>From Kanpur, trained at IIMC, now with SBS Hindi in Sydney.</span></button></li>
+        <li><button class="wr" type="button" data-books="3"><span class="av" aria-hidden="true">SD</span><b>Shikha Dwivedi</b><span>Writes for magazines alongside a career in content.</span></button></li>
+        <li><button class="wr" type="button" data-books="4"><span class="av" aria-hidden="true">DR</span><b>Deepak Hira Ranganath</b><span>Writer, Magic Box.</span></button></li>
+        <li><button class="wr" type="button" data-books="4"><span class="av" aria-hidden="true">AS</span><b>Anita Sethi</b><span>Writer, Magic Box.</span></button></li>
+        <li><button class="wr" type="button" data-books="4"><span class="av" aria-hidden="true">DC</span><b>Deeksha Chaudhary</b><span>Writer, Magic Box.</span></button></li>
+      </ul>
+      <ul class="books">
+        <li><button class="lb" type="button" data-b="0"><b>मैं अक्सर सोचता हूँ</b><span>Main Aksar Sochta Hoon · Poetry</span></button></li>
+        <li><button class="lb" type="button" data-b="1"><b>गाँव से बीस पोस्टकार्ड</b><span>Gaanv Se Bees Postcard · Essays</span></button></li>
+        <li><button class="lb" type="button" data-b="2"><b>जंगली फूलों सी लड़की</b><span>Junglee Phoolon Si Ladki · Love stories</span></button></li>
+        <li><button class="lb" type="button" data-b="3"><b>कालजयी</b><span>Kaaljayi · Tales from the Vedas and Puranas</span></button></li>
+        <li><button class="lb" type="button" data-b="4"><b>मैजिक बॉक्स</b><span>Magic Box · For children</span></button></li>
+      </ul>
+    </div>
+    <p class="note rv"><b>The Mandali</b><span>The circle of writers Neelesh Misra began mentoring in 2011. They write the stories he narrates, and the imprint's first books come from its inner ring. Penguin collected their work in English in Storywallah, in 2018.</span></p>
+  </section>
+
+  <section class="sec" id="before">
+    <div class="sec-h rv">
+      <p class="eyebrow">Before the imprint</p>
+      <h2>Also by <i>Neelesh Misra.</i></h2>
+      <p>Seven earlier books, brought out by other publishers. The radio stories among them are where the wish for a publishing house began.</p>
+    </div>
+    <ul class="back rv">
+      <li><img src="img/b-173-hours.webp" alt="Cover of 173 Hours in Captivity" width="420" height="633" loading="lazy"><b>173 Hours in Captivity</b><span>2000 · HarperCollins</span><span>The hijacking of IC 814</span></li>
+      <li><img src="img/b-end-of-the-line.webp" alt="Cover of End of the Line" width="420" height="633" loading="lazy"><b>End of the Line</b><span>2001 · Penguin</span><span>The killing of the royals in Nepal</span></li>
+      <li><img src="img/b-timezone.webp" alt="Cover of Once Upon a Timezone" width="420" height="633" loading="lazy"><b>Once Upon a Timezone</b><span>2006 · HarperCollins</span><span>A novel</span></li>
+      <li><img src="img/b-absent-state.webp" alt="Cover of The Absent State" width="420" height="633" loading="lazy"><b>The Absent State</b><span>2010 · Hachette</span><span>With Rahul Pandita</span></li>
+      <li><img src="img/b-yaad-sheher-1.webp" alt="Cover of Yaad Sheher, Volume 1" width="420" height="633" loading="lazy"><b>Yaad Sheher, Volume 1</b><span>2013 · Westland</span><span>Stories from the radio</span></li>
+      <li><img src="img/b-yaad-sheher-2.webp" alt="Cover of Yaad Sheher, Volume 2" width="420" height="633" loading="lazy"><b>Yaad Sheher, Volume 2</b><span>2013 · Westland</span><span>Stories from the radio</span></li>
+      <li><img src="img/b-bas-itni-si.webp" alt="Cover of Bas, Itni Si Thi Ye Kahani" width="420" height="633" loading="lazy"><b>Bas, Itni Si Thi Ye Kahani</b><span>2015 · Nine Books</span><span>Fourteen radio stories, edited by him</span></li>
+    </ul>
+  </section>
+
+  <section class="sec" id="news">
+    <div class="sec-h rv">
+      <p class="eyebrow">Recognition</p>
+      <h2>Read, rated, and <i>honoured.</i></h2>
+    </div>
+    <div class="rec">
+      <div class="laurel rv">
+        <svg class="big" viewBox="0 0 80 80" aria-hidden="true"><use href="#laurel"></use></svg>
+        <svg viewBox="0 0 80 80" aria-hidden="true"><use href="#laurel"></use></svg>
+        <div>
+          <h3>Dainik Jagran Kriti Samman, Hindi Bestseller 2025</h3>
+          <p>Awarded in the poetry category to Main Aksar Sochta Hoon, at India International Centre, New Delhi, on 28 May 2026.</p>
+        </div>
+        <a href="https://neeleshmisra.com/read/whats-new/neelesh-misras-main-aksar-sochta-hoon-wins-dainik-jagran-kriti-samman-for-hindi-bestseller-2025/articleshow/131386626.html">Read the announcement →</a>
+      </div>
+      <div class="side2">
+        <div class="rv">
+          <h4 class="sub">Readers on Amazon.in</h4>
+          <ul class="rate">
+            <li><span class="n">मैं अक्सर सोचता हूँ</span><span class="v num">★ 4.6 <small>· 55</small></span><span class="bar"><i style="--w:100%"></i></span></li>
+            <li><span class="n">जंगली फूलों सी लड़की</span><span class="v num">★ 4.9 <small>· 26</small></span><span class="bar"><i style="--w:47.3%"></i></span></li>
+            <li><span class="n">मैजिक बॉक्स</span><span class="v num">★ 4.7 <small>· 14</small></span><span class="bar"><i style="--w:25.5%"></i></span></li>
+            <li><span class="n">गाँव से बीस पोस्टकार्ड</span><span class="v num">★ 4.1 <small>· 10</small></span><span class="bar"><i style="--w:18.2%"></i></span></li>
+            <li><span class="n">कालजयी</span><span class="v num">★ 3.9 <small>· 6</small></span><span class="bar"><i style="--w:10.9%"></i></span></li>
+          </ul>
+        </div>
+        <div class="rv">
+          <h4 class="sub">In the news</h4>
+          <ul class="press">
+            <li><a href="https://theprint.in/india/neelesh-misra-releases-five-books-under-his-new-slow-imprint/2363431"><span class="o">PTI · ThePrint · Nov 2024</span><b>Neelesh Misra releases five books under his new ‘Slow Imprint’</b><span class="ar" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://magzter.com/stories/entertainment/Storizen/PAUSE-READ-FEEL-A-NEW-CHAPTER-IN-INDIAN-LITERATURE-NEELESH-MISRA"><span class="o">Storizen cover story · Mar 2025</span><b>Pause, Read, Feel: A New Chapter in Indian Literature</b><span class="ar" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.gaonconnection.com/the-neelesh-misra-section/neelesh-misra-poetry-collection-main-aksar-sochta-hoon-receives-dainik-jagran-kriti-samman-for-best-hindi-bestseller/articleshow/131409033.html"><span class="o">Gaon Connection · May 2026</span><b class="hi">‘मैं अक्सर सोचता हूँ’ को दैनिक जागरण कृति सम्मान</b><span class="ar" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="next">
+    <div class="sec-h rv">
+      <p class="eyebrow">What comes next</p>
+      <h2>A list that grows <i>slowly.</i></h2>
+      <p>The plan set out at the launch, in the order it will happen.</p>
+    </div>
+    <ol class="next rv">
+      <li><b>Hindi first</b><span>Books in every genre, for children and adults. The first five cover poetry, essays, love stories, mythology and children's tales.</span></li>
+      <li><b>A wider list</b><span>More titles, each one chosen and presented by Neelesh Misra.</span></li>
+      <li><b>English next</b><span>Westland's publisher has said English books will follow, for readers beyond Hindi.</span></li>
+    </ol>
+  </section>
+
+  <section class="sec" id="universe">
+    <div class="sec-h rv">
+      <p class="eyebrow">The Slow universe</p>
+      <h2>One part of a <i>larger pause.</i></h2>
+      <p>Slow Imprint belongs to the Slow Movement, Neelesh Misra's effort to make room for a calmer, more rooted life.</p>
+    </div>
+    <ul class="uni rv">
+      <li class="here"><a href="#books"><b>Slow Imprint</b><span>Books. You are here.</span></a></li>
+      <li><a href="https://neeleshmisra.com/watch/the-slow-interview"><b>The Slow Interview ↗</b><span>Long, unhurried conversations, since 2018.</span></a></li>
+      <li><a href="https://neeleshmisra.com/audio-stories"><b>Audio stories ↗</b><span>Yaadon Ka Idiot Box, Kahaani Express, Magic Box.</span></a></li>
+      <li><a href="https://neeleshmisra.com/read/whats-new/neelesh-misra-builds-a-home-for-his-stories-loved-by-millions-the-slow-app/articleshow/131411877.html"><b>The Slow App ↗</b><span>One home for the stories, interviews, films and music.</span></a></li>
+      <li><a href="https://neeleshmisra.com/movie/kood"><b>Kood ↗</b><span>The first film from Slow Motion Pictures.</span></a></li>
+      <li><a href="https://www.youtube.com/@slowmusicbyneeleshmisra"><b>Slow Music ↗</b><span>The music label.</span></a></li>
+      <li><a href="https://www.gaonconnection.com/"><b>Gaon Connection ↗</b><span>Rural India's media platform, since 2012.</span></a></li>
+      <li><a href="https://neeleshmisra.com/"><b>neeleshmisra.com ↗</b><span>Everything Neelesh Misra makes.</span></a></li>
+    </ul>
+  </section>
+</div>
+</main>
+
+<div class="booti" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <p>Slow Imprint is the publishing house of the Slow Movement, founded by Neelesh Misra. Its books are published with Eka, the language imprint of Westland Books, and Gaon Connection.</p>
+      </div>
+      <div>
+        <h4>This site</h4>
+        <ul><li><a href="#books">Books</a></li><li><a href="#story">How it began</a></li><li><a href="#why">Why books</a></li><li><a href="#writers">Writers</a></li><li><a href="#news">Recognition</a></li></ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul><li><a href="https://neeleshmisra.com/">neeleshmisra.com</a></li><li><a href="https://www.youtube.com/@NeeleshMisra">YouTube</a></li><li><a href="https://www.instagram.com/neeleshmisra/">Instagram</a></li><li class="gcf"><a href="https://www.gaonconnection.com/" aria-label="Gaon Connection"><img src="img/gc-logo-dark.png" alt="Gaon Connection"></a></li></ul>
+      </div>
+    </div>
+    <p class="credit"><span>© 2026 Slow Imprint</span><span>Designed and developed by <a href="https://postmanco.com" target="_blank" rel="noopener">Postman &amp; Co.</a></span></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, body=document.body;
+  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function $(s,c){return (c||document).querySelector(s)}
+  function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
+
+  /* theme */
+  var tb=$("#theme-toggle");
+  if(tb)tb.addEventListener("click",function(){
+    var cur=root.getAttribute("data-theme");
+    if(!cur)cur=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+    var next=cur==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("si-theme",next)}catch(e){}
+  });
+
+  /* menu */
+  var mb=$("#menu-toggle");
+  function menu(open){body.classList.toggle("menu",open);if(mb){mb.setAttribute("aria-expanded",open?"true":"false");mb.setAttribute("aria-label",open?"Close the menu":"Open the menu")}}
+  if(mb)mb.addEventListener("click",function(){menu(!body.classList.contains("menu"))});
+  $$("#sheet a").forEach(function(a){a.addEventListener("click",function(){menu(false)})});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")menu(false)});
+
+  /* books */
+  var BOOKS=[
+    {c:"c1",hi:"मैं अक्सर सोचता हूँ",au:"नीलेश मिसरा",rom:"Main Aksar Sochta Hoon",by:"Neelesh Misra",tag:"Poetry · Award winner",
+     ds:"His first book of poems, after years of writing songs. Free verse, ghazals and songs on love, nostalgia, city life, the search for roots and the worries of our time. A QR code on the cover plays them in his own voice.",
+     meta:["★ 4.6 from 55 readers","Hindi","Paperback and Kindle","Kriti Samman, Hindi Bestseller 2025"],
+     buy:[["Amazon","https://www.amazon.in/dp/9360452548"],["Kindle","https://www.amazon.in/dp/B0DVZ6RPPD"],["Crossword","https://www.crossword.in/products/main-aksar-sochta-hoon-hindi"]]},
+    {c:"c2",hi:"गाँव से बीस पोस्टकार्ड",au:"शिव बालक मिसरा",rom:"Gaanv Se Bees Postcard",by:"Shiv Balak Misra",tag:"Essays · The book that started it",
+     ds:"Twenty essays on India's villages, written like postcards to readers in the city: how villages live, what their young people want, and what rarely gets told. This is the book the imprint was built for.",
+     meta:["★ 4.1 from 10 readers","Hindi","232 pages","Paperback and Kindle"],
+     buy:[["Amazon","https://www.amazon.in/dp/B0G2YJCMGG"],["Crossword","https://www.crossword.in/products/gaanv-se-bees-postcard-hindi"]]},
+    {c:"c3",hi:"जंगली फूलों सी लड़की",au:"अनुलता राज नायर",rom:"Junglee Phoolon Si Ladki",by:"Anulata Raj Nair",tag:"Love stories",
+     ds:"Thirteen modern love stories with women at their centre, by the writer who leads the Mandali.",
+     meta:["★ 4.9 from 26 readers","Hindi","192 pages","Paperback and Kindle"],
+     buy:[["Amazon","https://www.amazon.in/dp/9360457078"],["BuyBooksIndia","https://www.buybooksindia.com/junglee-phoolon-si-ladki-9789360457075-113856.htm"]]},
+    {c:"c4",hi:"कालजयी",au:"कहानियाँ वेदों पुराणों से",rom:"Kaaljayi: Kahaniyan Vedon Puranon Se",by:"Chhavi Nigam, Vrishali Jain, Shikha Dwivedi and Anulata Raj Nair",tag:"Mythology",
+     ds:"Lesser-known tales from the Vedas and Puranas, retold by four writers of the Mandali.",
+     meta:["★ 3.9 from 6 readers","Hindi","176 pages","Paperback and Kindle"],
+     buy:[["Crossword","https://www.crossword.in/products/kaaljayi-kahaniyan-vedon-puranon-se-hindi"],["BuyBooksIndia","https://www.buybooksindia.com/kaaljayi-kahaniyan-vedon-puranon-se-9789360459109-113733.htm"]]},
+    {c:"c5",hi:"मैजिक बॉक्स",au:"बच्चों की कहानियाँ",rom:"Magic Box",by:"Anulata Raj Nair, Deepak Hira Ranganath, Anita Sethi and Deeksha Chaudhary",tag:"For children",
+     ds:"Stories for children, from the same world as the Magic Box audio series.",
+     meta:["★ 4.7 from 14 readers","Hindi","Paperback and Kindle"],
+     buy:[["BuyBooksIndia","https://www.buybooksindia.com/magic-box-hindi--9789360457150-113725.htm"]]}
+  ];
+  var picks=$$("#shelf .pick"), big=$("#big"), ob=$("#open-body"), cur=0;
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+  function select(i,scroll){
+    var b=BOOKS[i]; if(!b)return; cur=i;
+    picks.forEach(function(p,k){p.setAttribute("aria-pressed",k===i?"true":"false")});
+    big.className="b3 "+b.c;
+    $("#o-tag").textContent=b.tag; $("#o-hi").textContent=b.hi; $("#o-rom").textContent=b.rom; $("#o-by").textContent=b.by; $("#o-ds").textContent=b.ds;
+    var m=$("#o-meta"); m.textContent="";
+    b.meta.forEach(function(t,k){m.appendChild(el("li",k===0?"star":"",t))});
+    var buy=$("#o-buy"); buy.textContent="";
+    b.buy.forEach(function(x,k){var a=el("a","btn"+(k===0?" fill":""),x[0]);a.href=x[1];buy.appendChild(a)});
+    rot=0;vel=0;tiltX=0;tiltY=0;pose();
+    $$("#mood button").forEach(function(x){x.setAttribute("aria-pressed",+x.getAttribute("data-b")===i?"true":"false")});
+    if(!reduce){ob.classList.remove("swap");void ob.offsetWidth;ob.classList.add("swap")}
+    if(scroll){var o=$("#open");if(o)o.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"})}
+  }
+  picks.forEach(function(p){p.addEventListener("click",function(){select(+p.getAttribute("data-b"),false)})});
+
+  /* the wall of covers: pick any one */
+  var wall=$("#wall");
+  if(wall)wall.addEventListener("click",function(e){var c=e.target.closest?e.target.closest(".wc"):null;if(c)select(+c.getAttribute("data-b"),true)});
+
+  /* help me choose */
+  var moods=$$("#mood button");
+  moods.forEach(function(m){m.addEventListener("click",function(){
+    var i=+m.getAttribute("data-b"); select(i,false);
+    if(picks[i]&&picks[i].scrollIntoView)picks[i].scrollIntoView({behavior:reduce?"auto":"smooth",block:"nearest",inline:"center"});
+  })});
+  var shelfEl=$("#shelf");
+  if(shelfEl)shelfEl.addEventListener("keydown",function(e){
+    if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
+    var n=(cur+(e.key==="ArrowRight"?1:BOOKS.length-1))%BOOKS.length; select(n,false); picks[n].focus(); e.preventDefault();
+  });
+
+  /* turn the open book in your hands: drag to spin it, let go and it comes back */
+  var stand=$("#stand"), rot=0, vel=0, dragging=false, lastX=0, spin=0, tiltX=0, tiltY=0;
+  function pose(){big.style.setProperty("--rx",(rot+tiltX).toFixed(1)+"deg");big.style.setProperty("--ry",tiltY.toFixed(1)+"deg")}
+  function settle(){
+    spin=0; if(dragging)return;
+    if(Math.abs(vel)>.25){rot+=vel;vel*=.95;pose();spin=requestAnimationFrame(settle);return}
+    var d=Math.round(rot/360)*360-rot;
+    if(Math.abs(d)<.4){rot=0;vel=0;pose();big.classList.remove("drag");return}
+    rot+=d*.09;pose();spin=requestAnimationFrame(settle);
+  }
+  if(stand){
+    stand.addEventListener("pointerdown",function(e){
+      dragging=true;lastX=e.clientX;vel=0;tiltX=tiltY=0;big.classList.add("drag");
+      if(spin){cancelAnimationFrame(spin);spin=0}
+      try{stand.setPointerCapture(e.pointerId)}catch(err){}
+    });
+    stand.addEventListener("pointermove",function(e){
+      if(dragging){var dx=e.clientX-lastX;lastX=e.clientX;rot+=dx*.75;vel=dx*.75;pose();return}
+      if(reduce||spin||e.pointerType!=="mouse")return;
+      var r=stand.getBoundingClientRect();tiltX=-((e.clientX-r.left)/r.width-.5)*30;tiltY=-((e.clientY-r.top)/r.height-.5)*14;pose();
+    });
+    var endDrag=function(){if(!dragging)return;dragging=false;if(!spin)spin=requestAnimationFrame(settle)};
+    stand.addEventListener("pointerup",endDrag);
+    stand.addEventListener("pointercancel",endDrag);
+    stand.addEventListener("pointerleave",function(){tiltX=tiltY=0;if(!dragging&&!spin)pose()});
+  }
+
+  /* earlier covers lean toward the cursor */
+  if(!reduce)$$(".back li").forEach(function(li){
+    var im=$("img",li);
+    li.addEventListener("pointermove",function(e){var r=li.getBoundingClientRect();im.style.setProperty("--ty",(((e.clientX-r.left)/r.width-.5)*18).toFixed(1)+"deg");im.style.setProperty("--tx",(-((e.clientY-r.top)/r.height-.5)*10).toFixed(1)+"deg")});
+    li.addEventListener("pointerleave",function(){im.style.setProperty("--ty","0deg");im.style.setProperty("--tx","0deg")});
+  });
+
+  /* trade the scroll for a shelf */
+  var mins=$("#mins"), mo=$("#mins-o"), reads=$$("#reads li"), sum=$("#sum");
+  function plural(n,w){return n+" "+w+(n===1?"":"s")}
+  function trade(){
+    if(!mins)return;
+    var m=+mins.value, perDay=m/60*40, total=0, h=Math.floor(m/60), r=m%60;
+    var label=(h?plural(h,"hour"):"")+(h&&r?" ":"")+(r?r+" minutes":"");
+    mo.textContent=""; mo.appendChild(document.createTextNode(label+" ")); mo.appendChild(el("small","","a day"));
+    reads.forEach(function(li){
+      var p=+li.getAttribute("data-p"), d=Math.ceil(p/perDay); total+=p;
+      $(".d",li).textContent=plural(d,"day");
+      $(".bar i",li).style.width=Math.min(100,perDay*7/p*100).toFixed(1)+"%";
+    });
+    var all=Math.ceil(total/perDay), yr=Math.round(perDay*365/(total/reads.length));
+    sum.textContent=""; sum.appendChild(document.createTextNode("Spend that time reading and all three are finished in "));
+    sum.appendChild(el("b","",plural(all,"day"))); sum.appendChild(document.createTextNode(". In a year, that is about "));
+    sum.appendChild(el("b","",plural(yr,"book"))); sum.appendChild(document.createTextNode(" this size."));
+  }
+  if(mins){mins.addEventListener("input",trade);trade()}
+
+  /* threads between writers and books */
+  var loom=$("#loom"), svg=$("#threads"), wrs=$$(".wr",loom), lbs=$$(".lb",loom), NS="http://www.w3.org/2000/svg";
+  function draw(){
+    if(!loom||!svg)return;
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    if(getComputedStyle(svg).display==="none")return;
+    var base=loom.getBoundingClientRect();
+    wrs.forEach(function(w,wi){
+      var a=w.getBoundingClientRect(), x1=a.right-base.left+6, y1=a.top-base.top+a.height/2;
+      w.getAttribute("data-books").split(" ").forEach(function(id){
+        var t=lbs[+id]; if(!t)return;
+        var b=t.getBoundingClientRect(), x2=b.left-base.left-4, y2=b.top-base.top+b.height/2, dx=(x2-x1)*.5;
+        var p=document.createElementNS(NS,"path");
+        p.setAttribute("d","M"+x1+" "+y1+" C"+(x1+dx)+" "+y1+" "+(x2-dx)+" "+y2+" "+x2+" "+y2);
+        p.setAttribute("data-w",wi); p.setAttribute("data-b",id); svg.appendChild(p);
+      });
+    });
+  }
+  function light(kind,idx){
+    if(!loom)return;
+    var on=idx!=null; loom.classList.toggle("lit",on);
+    wrs.forEach(function(w,wi){var has=w.getAttribute("data-books").split(" ").indexOf(String(idx))>-1;w.classList.toggle("hot",on&&(kind==="w"?wi===idx:has))});
+    lbs.forEach(function(l,li){var has=kind==="w"&&on?wrs[idx].getAttribute("data-books").split(" ").indexOf(String(li))>-1:false;l.classList.toggle("hot",on&&(kind==="b"?li===idx:has))});
+    $$("path",svg).forEach(function(p){p.classList.toggle("hot",on&&+p.getAttribute(kind==="w"?"data-w":"data-b")===idx)});
+  }
+  wrs.forEach(function(w,wi){
+    w.addEventListener("pointerenter",function(){light("w",wi)});
+    w.addEventListener("focus",function(){light("w",wi)});
+    w.addEventListener("pointerleave",function(){light()});
+    w.addEventListener("blur",function(){light()});
+    w.addEventListener("click",function(){var first=+w.getAttribute("data-books").split(" ")[0];select(first,true)});
+  });
+  lbs.forEach(function(l,li){
+    l.addEventListener("pointerenter",function(){light("b",li)});
+    l.addEventListener("focus",function(){light("b",li)});
+    l.addEventListener("pointerleave",function(){light()});
+    l.addEventListener("blur",function(){light()});
+    l.addEventListener("click",function(){select(li,true)});
+  });
+  draw();
+  window.addEventListener("resize",draw);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+  window.addEventListener("load",draw);
+
+  /* postcards follow the chapter you are reading */
+  var chs=$$("#chs .ch"), cards=$$("#deck .pc"), dots=$$("#dots i"), count=$("#count");
+  function chapter(i){
+    chs.forEach(function(c,k){c.classList.toggle("on",k===i)});
+    cards.forEach(function(c,k){c.classList.toggle("on",k===i)});
+    dots.forEach(function(d,k){d.classList.toggle("on",k===i)});
+    if(count)count.textContent="Postcard "+(i+1)+" of "+chs.length;
+  }
+  dots.forEach(function(d,k){d.addEventListener("click",function(){if(chs[k])chs[k].scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"})})});
+  chs.forEach(function(c,k){var art=cards[k]&&$(".art svg",cards[k]);if(art){var w=document.createElement("div");w.className="cart";w.setAttribute("aria-hidden","true");w.appendChild(art.cloneNode(true));c.insertBefore(w,c.firstChild)}});
+  var rail=$("#chs"), md=$$("#mdots i");
+  if(rail&&md.length)rail.addEventListener("scroll",function(){
+    var mid=rail.scrollLeft+rail.clientWidth/2, best=0, bd=1e9;
+    chs.forEach(function(c,k){var x=c.offsetLeft+c.offsetWidth/2, d=Math.abs(x-mid);if(d<bd){bd=d;best=k}});
+    md.forEach(function(d,k){d.classList.toggle("on",k===best)});
+  },{passive:true});
+  if("IntersectionObserver" in window){
+    var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)chapter(chs.indexOf(e.target))})},{rootMargin:"-46% 0px -46% 0px"});
+    chs.forEach(function(c){co.observe(c)});
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
+    $$(".rv").forEach(function(r){ro.observe(r)});
+  }else{$$(".rv").forEach(function(r){r.classList.add("in")})}
+
+  /* the sentence inks in as you read */
+  var ink=$("#ink"), words=[];
+  if(ink){
+    (function split(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(n){
+        if(n.nodeType===3){
+          var frag=document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function(w){
+            if(!w)return;
+            if(/^\s+$/.test(w)){frag.appendChild(document.createTextNode(" "));return}
+            var s=document.createElement("span");s.textContent=w;frag.appendChild(s);words.push(s);
+          });
+          node.replaceChild(frag,n);
+        }else if(n.nodeType===1){split(n)}
+      });
+    })(ink);
+  }
+
+  /* scroll: header, ribbon, ink */
+  var top=$("#top"), ribbon=$("#ribbon"), links=$$(".top nav a"), secs=links.map(function(a){return $(a.getAttribute("href"))}), tick=false;
+  function onScroll(){
+    tick=false;
+    var y=window.scrollY||0, vh=window.innerHeight, max=Math.max(1,document.documentElement.scrollHeight-vh);
+    if(top)top.classList.toggle("solid",y>40);
+    if(ribbon)ribbon.style.setProperty("--p",Math.min(1,y/max).toFixed(3));
+    if(wall&&y<1600)wall.style.setProperty("--sy",Math.round(y));
+    if(ink&&words.length){
+      var r=ink.getBoundingClientRect(), p=(vh*.82-r.top)/(r.height+vh*.28);
+      p=reduce?1:Math.max(0,Math.min(1,p));
+      var n=Math.round(p*words.length);
+      for(var i=0;i<words.length;i++)words[i].classList.toggle("in",i<n);
+    }
+    var curIdx=-1;
+    secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<vh*.4)curIdx=i});
+    links.forEach(function(a,i){a.classList.toggle("cur",i===curIdx)});
+  }
+  window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+  window.addEventListener("resize",onScroll);
+  onScroll();
+
+  /* hero: a voice that settles into the lines of a page */
+  var cv=$("#waves");
+  if(cv&&cv.getContext){
+    var ctx=cv.getContext("2d"), hero=cv.parentElement, W=0,H=0, px=-9999, py=-9999, energy=0, t=0, seen=true, raf=0;
+    function size(){var d=Math.min(window.devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;cv.width=Math.round(W*d);cv.height=Math.round(H*d);ctx.setTransform(d,0,0,d,0,0)}
+    function tok(n){return getComputedStyle(root).getPropertyValue(n).trim()||"#161616"}
+    function frame(){
+      raf=0; ctx.clearRect(0,0,W,H);
+      var calm=1-Math.max(0,Math.min(1,(window.scrollY||0)/(H*.62)));
+      var gap=W<640?28:34, rows=Math.floor(H/gap), fg=tok("--fg"), ac=tok("--accent"), redRow=rows-2, step=W<640?10:8;
+      for(var r=3;r<rows;r++){
+        var y0=r*gap+.5, red=r===redRow, amp=(7+13*Math.abs(Math.sin(r*1.7)))*calm*(reduce?.6:1), wide=W>=900;
+        ctx.beginPath();
+        for(var x=0;x<=W+step;x+=step){
+          var env=Math.sin(Math.PI*Math.min(1,x/W))*(wide?.18+.82*x/W:.55);
+          var y=y0+amp*env*(Math.sin(x*.011+t*.9+r*.8)+.5*Math.sin(x*.029-t*1.25+r*1.9));
+          if(energy>.01){var dx=x-px, dy=y0-py; y+=energy*20*Math.exp(-(dx*dx+dy*dy*3)/14000)*Math.sin(x*.07-t*7)}
+          if(x===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+        }
+        ctx.strokeStyle=red?ac:fg; ctx.globalAlpha=red?.75:.17; ctx.lineWidth=red?1.5:1; ctx.stroke();
+      }
+      ctx.globalAlpha=1;
+      if(!reduce&&seen){t+=.016;energy*=.955;raf=requestAnimationFrame(frame)}
+    }
+    function kick(){if(!raf)raf=requestAnimationFrame(frame)}
+    size(); frame();
+    window.addEventListener("resize",function(){size();kick()});
+    window.addEventListener("scroll",function(){if(reduce)kick()},{passive:true});
+    hero.addEventListener("pointermove",function(e){var r=hero.getBoundingClientRect();px=e.clientX-r.left;py=e.clientY-r.top;energy=1;kick()});
+    if("IntersectionObserver" in window){new IntersectionObserver(function(es){seen=es[0].isIntersecting;if(seen)kick()}).observe(hero)}
+    if(tb)tb.addEventListener("click",function(){setTimeout(kick,30)});
+  }
+})();
+</script>
+</body>
+</html>
