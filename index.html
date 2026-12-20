@@ -318,14 +318,20 @@ body.menu{overflow:hidden}
 @media (max-width:999px){.back{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:560px){.back{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:42%;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut);padding-top:12px}.back li{scroll-snap-align:start}}
 /* recognition */
-.rec{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.6rem,4vw,3rem);align-items:stretch}
+.rec{display:grid;gap:clamp(1.6rem,4vw,3rem)}
+.laurels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,2.4vw,1.6rem)}
 .laurel{background:var(--accent);color:var(--accent-ink);border-radius:14px;padding:clamp(1.6rem,4vw,3rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem;position:relative;overflow:hidden}
 .laurel svg{width:74px;height:74px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .laurel .big{position:absolute;right:-6%;bottom:-18%;width:62%;height:auto;opacity:.13;stroke-width:.8}
-.laurel h3{font-size:clamp(1.8rem,3.6vw,2.9rem);font-weight:300;line-height:1.1}
+.laurel.dk{background:var(--ink);color:#f4f4f1;border:1px solid var(--line)}
+.laurel.dk svg:not(.big){stroke:var(--accent-on-dark)}
+.laurel .top2{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.laurel .yr{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.laurel .who{font-family:var(--f-hi);font-size:1.15rem;opacity:.92;margin-bottom:.5rem}
+.laurel h3{font-size:clamp(1.6rem,2.7vw,2.3rem);font-weight:300;line-height:1.12}
 .laurel p{opacity:.92;max-width:46ch;margin-top:.8rem}
 .laurel a{font-weight:700;font-size:.95rem}
-.side2{display:grid;gap:clamp(1.6rem,4vw,2.4rem);align-content:start}
+.side2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.6rem,4vw,3rem);align-content:start}
 .sub{font-family:var(--f-body);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
 .rate{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
 .rate li{display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;align-items:baseline}
@@ -419,7 +425,7 @@ footer a:hover{color:var(--accent-on-dark)}
   .js .ch:not(.on){opacity:1}
   .loom{grid-template-columns:1fr}
   .loom svg.th,.loom .books{display:none}
-  .rec{grid-template-columns:1fr}
+  .laurels,.side2{grid-template-columns:1fr}
   .next{grid-template-columns:1fr}
   .next li{padding-inline:0}
   .next li+li{padding-inline-start:0;border-inline-start:0;border-top:1px solid var(--line)}
@@ -534,7 +540,7 @@ footer a:hover{color:var(--accent-on-dark)}
         <p class="rom" id="o-rom">Main Aksar Sochta Hoon</p>
         <p class="by" id="o-by">Neelesh Misra</p>
         <p class="ds" id="o-ds">His first book of poems, after years of writing songs. Free verse, ghazals and songs on love, nostalgia, city life, the search for roots and the worries of our time. A QR code on the cover plays them in his own voice.</p>
-        <ul class="meta" id="o-meta"><li class="star">★ 4.6 from 55 readers</li><li>Hindi</li><li>Paperback and Kindle</li><li>Kriti Samman, Hindi Bestseller 2025</li></ul>
+        <ul class="meta" id="o-meta"><li class="star">★ 4.6 from 55 readers</li><li>Hindi</li><li>Paperback and Kindle</li><li>Kriti Samman: best among bestsellers, 2025</li></ul>
         <div class="buy" id="o-buy"><a class="btn fill" href="https://www.amazon.in/dp/9360452548">Amazon</a><a class="btn" href="https://www.amazon.in/dp/B0DVZ6RPPD">Kindle</a><a class="btn" href="https://www.crossword.in/products/main-aksar-sochta-hoon-hindi">Crossword</a></div>
       </div>
     </article>
@@ -556,7 +562,7 @@ footer a:hover{color:var(--accent-on-dark)}
           <div class="pc"><div class="art"><svg viewBox="0 0 120 90"><rect x="14" y="30" width="92" height="50" rx="5"/><circle cx="42" cy="55" r="15"/><circle cx="42" cy="55" r="6"/><path d="M68 44h28M68 54h28"/><circle class="r" cx="82" cy="68" r="4.5"/><path d="M30 30L76 6"/><path class="r" d="M92 16c4 3 4 8 0 11M100 10c7 6 7 16 0 22"/></svg></div><div class="side"><span class="stamp"><b>2011</b><span>ON AIR</span></span><div class="addr"><b>A son who tells stories</b><i></i><span>Yaadon Ka Idiot Box, BIG FM</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
           <div class="pc"><div class="art"><svg viewBox="0 0 120 90"><path d="M26 22h54v60H26z"/><path d="M34 14h54v60" /><path d="M36 36h34M36 46h34M36 56h34M36 66h20"/><path class="r" d="M96 34l12 12-30 30-14 3 3-15z"/></svg></div><div class="side"><span class="stamp"><b>2 years</b><span>IN SECRET</span></span><div class="addr"><b>The hidden manuscript</b><i></i><span>Twenty essays, at home</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
           <div class="pc"><div class="art"><svg viewBox="0 0 120 90"><path class="r" d="M16 20h14v60H16z"/><path d="M34 12h16v68H34zM54 24h12v56H54zM70 16h16v64H70z"/><path d="M90 28l13-4 14 54-13 4z"/><path d="M6 80h112M40 22h4M40 28h4M76 26h4"/></svg></div><div class="side"><span class="stamp"><b>18 Nov 2024</b><span>NEW DELHI</span></span><div class="addr"><b>Five books, one evening</b><i></i><span>India International Centre</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
-          <div class="pc"><div class="art"><svg viewBox="0 0 80 80"><use class="r" href="#laurel"></use></svg></div><div class="side"><span class="stamp"><b>28 May 2026</b><span>NEW DELHI</span></span><div class="addr"><b>A first laurel</b><i></i><span>Dainik Jagran Kriti Samman</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
+          <div class="pc"><div class="art"><svg viewBox="0 0 80 80"><use class="r" href="#laurel"></use></svg></div><div class="side"><span class="stamp"><b>2025, 2026</b><span>NEW DELHI</span></span><div class="addr"><b>Father first, then son</b><i></i><span>Two honours, one shelf</span><i></i></div></div><svg class="mark" viewBox="0 0 60 24"><path d="M2 6c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 13c7-5 11 5 18 0s11 5 18 0 11 5 18 0M2 20c7-5 11 5 18 0s11 5 18 0 11 5 18 0"/></svg></div>
         </div>
         <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><span id="count">Postcard 1 of 7</span></div>
       </div>
@@ -600,10 +606,10 @@ footer a:hover{color:var(--accent-on-dark)}
           <p>On stage, the voice from the radio introduces himself the way he always has, as a storyteller. He reads from every book and sings a song from an album still in the making.</p>
         </li>
         <li class="ch">
-          <p class="when"><b>28 May 2026</b><span>New Delhi</span></p>
-          <h3>A first laurel</h3>
-          <p>Main Aksar Sochta Hoon, Neelesh Misra's first book of poems, receives the Dainik Jagran Kriti Samman as a Hindi bestseller of 2025.</p>
-          <p>It sits on the same shelf as twenty postcards from a village.</p>
+          <p class="when"><b>2025 and 2026</b><span>New Delhi</span></p>
+          <h3>Father first, then son</h3>
+          <p>In February 2025 the father's essays, the book he had been ready to print at his own expense, receive a Special Citation at the Kalinga Literary Festival Book Awards.</p>
+          <p>In May 2026 the son's first book of poems, Main Aksar Sochta Hoon, receives the Dainik Jagran Kriti Samman as the best among the Hindi bestsellers of 2025. The two books sit on the same shelf.</p>
         </li>
       </ol>
     </div>
@@ -700,14 +706,27 @@ footer a:hover{color:var(--accent-on-dark)}
       <h2>Read, rated, and <i>honoured.</i></h2>
     </div>
     <div class="rec">
-      <div class="laurel rv">
-        <svg class="big" viewBox="0 0 80 80" aria-hidden="true"><use href="#laurel"></use></svg>
-        <svg viewBox="0 0 80 80" aria-hidden="true"><use href="#laurel"></use></svg>
-        <div>
-          <h3>Dainik Jagran Kriti Samman, Hindi Bestseller 2025</h3>
-          <p>Awarded in the poetry category to Main Aksar Sochta Hoon, at India International Centre, New Delhi, on 28 May 2026.</p>
+      <div class="laurels">
+        <div class="laurel dk rv">
+          <svg class="big" viewBox="0 0 80 80" aria-hidden="true"><use href="#laurel"></use></svg>
+          <div class="top2"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#laurel"></use></svg><span class="yr">February 2025</span></div>
+          <div>
+            <p class="who">गाँव से बीस पोस्टकार्ड · Shiv Balak Misra</p>
+            <h3>Special Citation, Kalinga Literary Festival Book Awards</h3>
+            <p>Given in the Hindi category to Gaanv Se Bees Postcard, the book this imprint was started for, at India International Centre, New Delhi, on 15 February 2025.</p>
+          </div>
+          <a href="https://www.theweek.in/wire-updates/national/2025/02/15/lst2-book-award-klf.html">Read the PTI report →</a>
         </div>
-        <a href="https://neeleshmisra.com/read/whats-new/neelesh-misras-main-aksar-sochta-hoon-wins-dainik-jagran-kriti-samman-for-hindi-bestseller-2025/articleshow/131386626.html">Read the announcement →</a>
+        <div class="laurel rv">
+          <svg class="big" viewBox="0 0 80 80" aria-hidden="true"><use href="#laurel"></use></svg>
+          <div class="top2"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#laurel"></use></svg><span class="yr">May 2026</span></div>
+          <div>
+            <p class="who">मैं अक्सर सोचता हूँ · Neelesh Misra</p>
+            <h3>The best among the bestsellers: Dainik Jagran Kriti Samman</h3>
+            <p>Main Aksar Sochta Hoon was named Best of Hindi Bestseller 2025 in poetry, in the category Uttam Mein Sarvottam, the best of the best. Presented at India International Centre, New Delhi, on 28 May 2026.</p>
+          </div>
+          <a href="https://neeleshmisra.com/read/whats-new/neelesh-misras-poetry-book-main-aksar-sochta-hoon-wins-dainik-jagrans-award-for-best-among-best-sellers/articleshow/131386626.html">Read the announcement →</a>
+        </div>
       </div>
       <div class="side2">
         <div class="rv">
@@ -813,11 +832,11 @@ footer a:hover{color:var(--accent-on-dark)}
   var BOOKS=[
     {c:"c1",hi:"मैं अक्सर सोचता हूँ",au:"नीलेश मिसरा",rom:"Main Aksar Sochta Hoon",by:"Neelesh Misra",tag:"Poetry · Award winner",
      ds:"His first book of poems, after years of writing songs. Free verse, ghazals and songs on love, nostalgia, city life, the search for roots and the worries of our time. A QR code on the cover plays them in his own voice.",
-     meta:["★ 4.6 from 55 readers","Hindi","Paperback and Kindle","Kriti Samman, Hindi Bestseller 2025"],
+     meta:["★ 4.6 from 55 readers","Hindi","Paperback and Kindle","Kriti Samman: best among bestsellers, 2025"],
      buy:[["Amazon","https://www.amazon.in/dp/9360452548"],["Kindle","https://www.amazon.in/dp/B0DVZ6RPPD"],["Crossword","https://www.crossword.in/products/main-aksar-sochta-hoon-hindi"]]},
     {c:"c2",hi:"गाँव से बीस पोस्टकार्ड",au:"शिव बालक मिसरा",rom:"Gaanv Se Bees Postcard",by:"Shiv Balak Misra",tag:"Essays · The book that started it",
      ds:"Twenty essays on India's villages, written like postcards to readers in the city: how villages live, what their young people want, and what rarely gets told. This is the book the imprint was built for.",
-     meta:["★ 4.1 from 10 readers","Hindi","232 pages","Paperback and Kindle"],
+     meta:["★ 4.1 from 10 readers","Hindi","232 pages","Paperback and Kindle","KLF Book Awards, Special Citation"],
      buy:[["Amazon","https://www.amazon.in/dp/B0G2YJCMGG"],["Crossword","https://www.crossword.in/products/gaanv-se-bees-postcard-hindi"]]},
     {c:"c3",hi:"जंगली फूलों सी लड़की",au:"अनुलता राज नायर",rom:"Junglee Phoolon Si Ladki",by:"Anulata Raj Nair",tag:"Love stories",
      ds:"Thirteen modern love stories with women at their centre, by the writer who leads the Mandali.",
